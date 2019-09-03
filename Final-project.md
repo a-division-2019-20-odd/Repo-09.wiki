@@ -159,6 +159,8 @@ The principle of over wrapping is that the product is pushed through a sheet of 
 
 **Double Twist Protected Twist wrapping machine:**
 
+
+
 **Product dimensions**
 - Length: 20 – 45 mm
 - Width: 12 – 25 mm
