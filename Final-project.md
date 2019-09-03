@@ -239,6 +239,8 @@ Height: 1900 mm
 **“Horizontal form fill seal machine: FCB”**
 High performance horizontal form fill seal machine for primary packaging of chocolate bars.
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/FCB.jpg)
+
 **Special features:**
 * 	Maximum availability
 * 	Ideal system ergonomics
