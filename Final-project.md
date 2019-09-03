@@ -6,10 +6,7 @@
 Chocolate wrapping system is one of the important stages of chocolate making process. Wrapping system enables the engineer to create innovative and offers freedom to design creative packing styles. The packaging process should work hand-in- hand to develop the right packaging for the product and guaranteed way of packaging with design and quality. Packaging consists of all the activities of designing and hence the wrapping machine should run smoothly throughout the packaging process. 
 
 
-
-
-
-
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/choco.jfif)
 
 
 
