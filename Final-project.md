@@ -68,9 +68,12 @@ There are six distinct categories for our machines to satisfy the wrapping proce
  **EXISTING SOLUTIONS:**
 
 **Single Twist Wrapping Machine:**
+
 A single twist wrapping machine is a machine which seals the ends of the chocolate with wrap simply by twisting the film. To enable this to take place the film needs to be stiff and cellophane is often used. Cellophane has the extra benefit of producing a nice crackling sound when the pack is unwrapped.
 Twist wrappers are almost exclusively found in the confectionery industry where they are used for the high-speed wrapping of individual sweets. Again, the sheet of film is fed from a reel and the pack is transferred through it. [2]
+
 **Product Description:**
+
  Single Twist Candy Wrapping Machine is extensively used for packing of mango bite toffee. This machine is widely acknowledged for easy operation, best performance and high functionality. With the help of progressive technology ,upgraded ideas and visuals and also the important factor is to use supreme quality components as it must ensure safety and economical.
 
 **Features:**
@@ -94,6 +97,7 @@ Twist wrappers are almost exclusively found in the confectionery industry where 
 *  Optional Servo Motor +Touch Screen control version, date printer can be available
 
 **Automation:**
+
 Packaging operations can be designed for variable package sizes and forms or for handling only uniform packages, where the machinery or packaging line is adjustable between production runs. Certainly slow manual operations allow workers to be flexible to package variation but also some automated lines can handle significant random variation.
 Moving from manual operations, through semi-automatic operations to fully automated packaging lines offers advantages to some packagers. Other than the obvious control of labor costs, quality can be more consistent, and throughput can be optimized.
 Large fully automatic packaging lines can involve several pieces of major equipment from different manufactures as well as conveyors and ancillary equipment. Integrating such systems can be a challenge. Often consultants or external engineering firms are used to coordinate large projects.[4]
@@ -102,18 +106,18 @@ Large fully automatic packaging lines can involve several pieces of major equipm
 **Chocolate Coin Wrapping Machine**
 
 This is a type of device that you can use in wrapping chocolate that assumes the shape of a coin. You can opt for the modern type of machine which substitutes packing with single chromo paper for colored chocolate paper.
+
 **Principle:**
+
 The principle of over wrapping is that the product is pushed through a sheet of film which is cut from a single real .either base or longitudinal heat seal is the made where the film overlaps. As the pack moves through the machine shaped plates from the envelope appearance which is then sealed using heated plates or belts. Speeds can range from few packs per minute for a semi automatic machine up to thousand per minute for the highest speed chocolate pack wrappers.[5]
 
 **Features:**
 
-*  Production capacity and the wrapping arrangements.
 *  Total power requirements
-*  Machine dimensions including the weight and size.
 *  Touch screen and PLC control system
 *  Sensors that can automatically detect the presence of chocolate and paper.
 *  Flexible die mould system which you can change to different sizes.
-*  Proper certification such as CE and ISO that ensures the machine is of high quality.
+*  Proper certification which ensures the machine is of high quality.
 
 **Main Parts of the Chocolate Coin Wrapping machine:**
 
@@ -125,54 +129,48 @@ The principle of over wrapping is that the product is pushed through a sheet of 
 *  Intelligent temperature controller
 *  PLC control system complete with a touch screen for easy operations.
 
-Double Twist Protected Twist wrapping machine:
-Products
-- Deposited Chocolate Products
-- Enrobed Chocolate Products
- 
+**Double Twist Protected Twist wrapping machine:**
 
-
-The continuous motion principle of the machine enables efficient and
-reliable high-performance wrapping of mass production.
-
-Output
-- up to 1300 products / min
-
-Product dimensions
+**Product dimensions**
 - Length: 20 – 45 mm
 - Width: 12 – 25 mm
 - Height: 6 – 18 mm
 
-Wrapping material
+**Wrapping material**
 - Wax paper
 - Cellophane
 - Polypropylene
 - Polyethylene
-Material dimensions
+
+**Material dimensions**
 - Reel diameter: up to 400 mm
 - Reel width: up to 120 mm
-- Core diameter: 70 – 76,2 mm
-Utilities
+- Core diameter: 70 – 76.2 mm
+
+**Utilities**
 - Connected load: 8 kVA
 - Compressed air consumption:
 1m³/ h; 600 kPa
-Measurements
+
+**Measurements**
+
  Machine Length: 4600 mm
 (with 4-stage accumulation conveyor = 5125 mm)
 Width: 1650 mm
 Height: 1890 mm
 
 
- Switch cabinet:
+ **Switch cabinet:**
+
 Length: 2000 mm
 Width: 500 mm
 Height: 1900 mm
 
-Weight
+**Weight**
 - Machine: 3000 kg
 - Switch cabinet: 500 kg
 
-Special features
+ **Features:**
 - Servo control with PLC functions
 - A particularly gentle handling of the products is guaranteed by the continuous motion principle
 - machine speed control depending on the availability of products
@@ -194,12 +192,13 @@ Special features
 
 
 
-Options
+**Options:**
 - Web tracking control
 - Pressure-less product feeding
 - Optional device for hermetically sealed, airtight packages (“Protected Twist”)
 -additional reel holder with second round wrapping will be done on automatically  slicer.[6]
-WORKING
+
+**WORKING:**
 -It will pack chocolate inside the machine.
 -It is horizantlly arranged and also horizantlly packed.
 -Twested on both side of chocolate automatically  show in below figure.
