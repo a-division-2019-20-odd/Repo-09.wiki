@@ -131,6 +131,8 @@ Large fully automatic packaging lines can involve several pieces of major equipm
 
 This is a type of device that you can use in wrapping chocolate that assumes the shape of a coin. You can opt for the modern type of machine which substitutes packing with single chromo paper for colored chocolate paper.
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/coin.jfif)
+
 **Principle:**
 
 The principle of over wrapping is that the product is pushed through a sheet of film which is cut from a single real .either base or longitudinal heat seal is the made where the film overlaps. As the pack moves through the machine shaped plates from the envelope appearance which is then sealed using heated plates or belts. Speeds can range from few packs per minute for a semi automatic machine up to thousand per minute for the highest speed chocolate pack wrappers.[5]
