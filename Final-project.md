@@ -256,6 +256,8 @@ Feeding and distribution system for chocolate chewing gum and other products.
 **“Folding box wrapping machine: LRM-DUO”**
 Target applications are smaller multipacks.
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/LRM-DUO.jpg)
+
 **Special features**:
 * 	Stands out with innovative multipacks.
 * 	Maximum product protection and performance in this segment.
