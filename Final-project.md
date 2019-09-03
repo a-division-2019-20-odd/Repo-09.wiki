@@ -67,6 +67,33 @@ There are six distinct categories for our machines to satisfy the wrapping proce
 
  **EXISTING SOLUTIONS:**
 
+**Pleat Wrapping Machine:**
+
+This process involves the formation of pleats around the chocolate and then using a label to seal the wrap .You can use it to wrap non-rectangular or circular chocolate products.
+Apart from above techniques you can also refer to some chocolates wrapping to styles to improve the look .The chocolate wrapping style of choice will depend on the type of chocolate you intend to pack.
+Pleat wrapping gathers film around a product and then uses a lable to seal the wrap. Pleat wrapping is mostly used for circular non rectangular products such as chocolates or cheese .Usually the pack is lifted through the film or paper which is then cut . An iris is then used to form the pattern of pleats before a self adhesive label is used to seal pack.
+
+**Qualities of pleat  wrapping system:**
+
+* Working speed-40-50 pcs/min
+* Wrapping film size roll outer<300mm
+* Roll inter<75mm
+* Width <90-140mm
+* Label size<50mm
+* Power=1.5kw 110V/220V/50 Hz
+* Air pressure=0.6MPA
+* Machine weight=400kgs[1]
+
+**Steps:**
+
+* Material is cut from reel to shape
+* Full safety system in operation
+* Products upto 980 gm can only be packed with  premium plate wrapped finish
+* The machine will be of semi auto model
+* pleating of product by stepwise
+* A perfect pleated finish is produced of each product
+
+
 **Single Twist Wrapping Machine:**
 
 A single twist wrapping machine is a machine which seals the ends of the chocolate with wrap simply by twisting the film. To enable this to take place the film needs to be stiff and cellophane is often used. Cellophane has the extra benefit of producing a nice crackling sound when the pack is unwrapped.
@@ -229,22 +256,5 @@ Target applications are smaller multipacks.
 * 	Maximum product protection and performance in this segment.
 * 	Cartooning and cellophane sealing on a compact platform.
 
-**Components used in wrapping machine**:
-* 	**Crank**:
- A crank is an arm which converts circular motion into reciprocating motion and vice versa.
-* 	**Lever**: 
- A Lever is a simple machine consisting of a beam or a rigid rod pivoted at a fixed hinge.
-* 	**Pump**:
- A Pump is a device that moves fluids by mechanical action.
-* 	**Electric motor**: 
- An electrical motor is a machine that converts electrical energy into mechanical energy.
-* 	**Button switch**:
- It is a simple switch mechanism for controlling some aspect of a machine or a process
-* 	**Controller**:
- It is an input device used to provide inputs to control an object or a character.
-* 	**Knob**: 
- A Knob is a round ball, especially at the end or on the surface of something.
-* 	**Piston**:
- It is a moving component that is contained by a cylinder and is made gas-tight by piston rings.
-* 	**Ramp**:
- It is a sloping surface joining two different levels, as at the entrance or between floors of the building.
+
+
