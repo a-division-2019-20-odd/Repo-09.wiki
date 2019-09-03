@@ -260,4 +260,17 @@ Target applications are smaller multipacks.
 * 	Cartooning and cellophane sealing on a compact platform.
 
 
+***
 
+
+|Sl. No.|Components or parts used|Mechanism|Links|
+|--|--|--|--|
+|1|Crank|A crank is an arm which converts circular motion into reciprocating motion and vice versa.|https://en.wikipedia.org|
+|2|Lever|A Lever is a simple machine consisting of a beam or a rigid rod pivoted at a fixed hinge.|https://en.wikipedia.org|
+|3|Pump|A Pump is a device that moves fluids by mechanical action.|https://en.wikipedia.org|
+|4|Electric Motor|An electrical motor is a machine that converts electrical energy into mechanical energy.|https://en.wikipedia.org|
+|5|Button Switch|It is a simple switch mechanism for controlling some aspect of a machine or a process.|https://en.wikipedia.org|
+|6|Controller|It is an input device used to provide inputs to control an object or a character.|https://en.wikipedia.org|
+|7|Knob|A Knob is a round ball, especially at the end or on the surface of something.|https://en.wikipedia.org|
+|8|Piston|It is a moving component that is contained by a cylinder and is made gas-tight by piston rings.|https://en.wikipedia.org|
+|9|Ramp|It is a sloping surface joining two different levels, as at the entrance or between floors of the building.|https://en.wikipedia.org|
