@@ -96,6 +96,8 @@ Pleat wrapping gathers film around a product and then uses a lable to seal the w
 A single twist wrapping machine is a machine which seals the ends of the chocolate with wrap simply by twisting the film. To enable this to take place the film needs to be stiff and cellophane is often used. Cellophane has the extra benefit of producing a nice crackling sound when the pack is unwrapped.
 Twist wrappers are almost exclusively found in the confectionery industry where they are used for the high-speed wrapping of individual sweets. Again, the sheet of film is fed from a reel and the pack is transferred through it. [2]
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/singlr%20twist.jfif)
+
 **Product Description:**
 
  Single Twist Candy Wrapping Machine is extensively used for packing of mango bite toffee. This machine is widely acknowledged for easy operation, best performance and high functionality. With the help of progressive technology ,upgraded ideas and visuals and also the important factor is to use supreme quality components as it must ensure safety and economical.
