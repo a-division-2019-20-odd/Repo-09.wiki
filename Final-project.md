@@ -249,6 +249,8 @@ High performance horizontal form fill seal machine for primary packaging of choc
 **“Feeding and buffering system: LDMATIC”**
 Feeding and distribution system for chocolate chewing gum and other products.
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Lomatic.jpg)
+
 **Special features:**
 * 	Full row and shape contents can be taken over, singled and discharged in rows.
 * 	High outputs due to servo-driven belts and over heated chains.
