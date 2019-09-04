@@ -276,3 +276,5 @@ Target applications are smaller multipacks.
 * [6]https://www.theegarten-pactec.de/packaging-machine/chd
 * [7]https://www.loeschpack.com
 
+The cost estimation of our chocolate wrapping machine is about 4000 rupees.
+
