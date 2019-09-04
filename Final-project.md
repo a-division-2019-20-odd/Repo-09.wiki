@@ -124,8 +124,8 @@ Twist wrappers are almost exclusively found in the confectionery industry where 
 **Automation:**
 
 Packaging operations can be designed for variable package sizes and forms or for handling only uniform packages, where the machinery or packaging line is adjustable between production runs. Certainly slow manual operations allow workers to be flexible to package variation but also some automated lines can handle significant random variation.
-Moving from manual operations, through semi-automatic operations to fully automated packaging lines offers advantages to some packagers. Other than the obvious control of labor costs, quality can be more consistent, and throughput can be optimized.
-Large fully automatic packaging lines can involve several pieces of major equipment from different manufactures as well as conveyors and ancillary equipment. Integrating such systems can be a challenge. Often consultants or external engineering firms are used to coordinate large projects.[4]
+Moving from manual operations, through semi-automatic operations to fully automated packaging lines offers advantages to some packagers. Other than the obvious control of labor costs, quality can be more consistent, and the output can be optimized.
+Large fully automatic packaging lines can involve several pieces of major equipment from different manufacturers. Integrating such systems can be a challenge. Often consultants or external engineering firms are used to coordinate large projects.[4]
 
  
 **Chocolate Coin Wrapping Machine**
@@ -136,12 +136,12 @@ This is a type of device that you can use in wrapping chocolate that assumes the
 
 **Principle:**
 
-The principle of over wrapping is that the product is pushed through a sheet of film which is cut from a single real .either base or longitudinal heat seal is the made where the film overlaps. As the pack moves through the machine shaped plates from the envelope appearance which is then sealed using heated plates or belts. Speeds can range from few packs per minute for a semi automatic machine up to thousand per minute for the highest speed chocolate pack wrappers.[5]
+The principle of over wrapping is that the product is pushed through a sheet of film which is cut from a single real .either base or longitudinal heat seal is made where the film overlaps. As the pack moves through the machine shaped plates from the envelope appearance which is then sealed using heated plates or belts. Speeds can range from few packs per minute for a semi automatic machine up to thousand per minute for the highest speed chocolate pack wrappers.[5]
 
 **Features:**
 
 *  Total power requirements
-*  Touch screen and PLC control system
+*  Touch screen operator
 *  Sensors that can automatically detect the presence of chocolate and paper.
 *  Flexible die mould system which you can change to different sizes.
 *  Proper certification which ensures the machine is of high quality.
@@ -150,11 +150,10 @@ The principle of over wrapping is that the product is pushed through a sheet of 
 
 *  Chocolate foil cutting unit
 *  Chocolate coin wrapping unit that simultaneously wraps the chocolate coins from the top and the bottom.
-*  Distribution system consisting of a conveyor belt and the feeders.
 *  Coining units that double the printing time and guarantee perfect coining.
 *  Power unit that will provide the power the machine needs for normal operations.
 *  Intelligent temperature controller
-*  PLC control system complete with a touch screen for easy operations.
+*  Touch screen for easy operations.
 
 **Double Twist Protected Twist wrapping machine:**
 
@@ -200,9 +199,9 @@ Height: 1900 mm
 - Switch cabinet: 500 kg
 
  **Features:**
-- Servo control with PLC functions
+- Servo control with touch screen functions
 - A particularly gentle handling of the products is guaranteed by the continuous motion principle
-- machine speed control depending on the availability of products
+- Machine speed control depending on the availability of products
 - Phasing and feeding belt for product synchronisation
 - Saving of wrapping material by “no product –no paper” -device
 - Infinitely variable adjustment of the twist gripper oscillation depending on the wrapping material quality
@@ -212,25 +211,12 @@ Height: 1900 mm
 - All electrical and electronic components are located in a separate switch cabinet
 - Excellent accessibility for operation, maintenance and cleaning purposes
 - Easy operation due to the touch screen
-- Due to the automatic operation, several machines can be handled by one operator.
-
-
-
-
-
-
-
-
-**Options:**
-- Web tracking control
-- Pressure-less product feeding
-- Optional device for hermetically sealed, airtight packages (“Protected Twist”)
--additional reel holder with second round wrapping will be done on automatically  slicer.[6]
+- Due to the automatic operation, several machines can be handled by one operator.[6]
 
 **WORKING:**
 -It will pack chocolate inside the machine.
 -It is horizantlly arranged and also horizantlly packed.
--Twested on both side of chocolate automatically  show in below figure.
+-Twested on both side of chocolate automatically.
 
 
 **Other examples are:**
