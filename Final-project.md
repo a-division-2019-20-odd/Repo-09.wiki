@@ -60,7 +60,7 @@ The wrapping machine was intended to replace the people wrapping the chocolate b
 * 	Flexible
 
 **PROCESS OF PACKAGING:**
-There are six distinct categories for our machines to satisfy the wrapping process. Manual input is how the operator will directly interact with the machine, by applying the necessary energy to wrap the bar. Energy storage is how the motion of the manual input is stored in the machine until wrapping begins. Manual trigger is how the operator will release the stored energy, ultimately wrapping the bar. Loading method is how the bar will reach the wrapping zone. The wrapping method is how the finished bar will be removed from the machine. These are some of the ideas for storage and trigger methods.
+There are six distinct categories for our machines to satisfy the wrapping process. Manual input is how the operator will directly interact with the machine, by applying the necessary energy to wrap the bar. Energy storage is how the motion of the manual input is stored in the machine until wrapping begins. Manual trigger is how the operator will release the stored energy, ultimately wrapping the bar. Loading method is how the bar will reach the wrapping zone. The wrapping method is how the finished bar will be removed from the machine. These are some of the ideas for storage and trigger methods.[1]
 
  **EXISTING SOLUTIONS:**
 
@@ -88,13 +88,13 @@ Pleat wrapping gathers film around a product and then uses a lable to seal the w
 * Products upto 980 gm can only be packed with  premium plate wrapped finish
 * The machine will be of semi auto model
 * pleating of product by stepwise
-* A perfect pleated finish is produced of each product
+* A perfect pleated finish is produced of each product[2]
 
 
 **Single Twist Wrapping Machine:**
 
 A single twist wrapping machine is a machine which seals the ends of the chocolate with wrap simply by twisting the film. To enable this to take place the film needs to be stiff and cellophane is often used. Cellophane has the extra benefit of producing a nice crackling sound when the pack is unwrapped.
-Twist wrappers are almost exclusively found in the confectionery industry where they are used for the high-speed wrapping of individual sweets. Again, the sheet of film is fed from a reel and the pack is transferred through it. [2]
+Twist wrappers are almost exclusively found in the confectionery industry where they are used for the high-speed wrapping of individual sweets. Again, the sheet of film is fed from a reel and the pack is transferred through it. [3]
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/singlr%20twist.jfif)
 
@@ -263,7 +263,7 @@ Target applications are smaller multipacks.
 **Special features**:
 * 	Stands out with innovative multipacks.
 * 	Maximum product protection and performance in this segment.
-* 	Cartooning and cellophane sealing on a compact platform.
+* 	Cartooning and cellophane sealing on a compact platform.[7]
 
 
 ***
@@ -280,3 +280,13 @@ Target applications are smaller multipacks.
 |7|Knob|A Knob is a round ball, especially at the end or on the surface of something.|https://en.wikipedia.org|
 |8|Piston|It is a moving component that is contained by a cylinder and is made gas-tight by piston rings.|https://en.wikipedia.org|
 |9|Ramp|It is a sloping surface joining two different levels, as at the entrance or between floors of the building.|https://en.wikipedia.org|
+
+**References:**
+[1] https://www.saintytee.com
+[2]https://www.amp-rose.com
+[3]https://www.indiamart.com/proddetail/single-twist-candy-wrapping-machine-7619268597.html
+[4]https://en.wikipedia.org/wiki/Packaging_machinery
+[5]https://www.alibaba.com
+[6]https://www.theegarten-pactec.de/packaging-machine/chd
+[7]https://www.loeschpack.com
+
