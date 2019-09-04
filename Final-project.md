@@ -69,6 +69,7 @@ There are six distinct categories for our machines to satisfy the wrapping proce
 This process involves the formation of pleats around the chocolate and then using a label to seal the wrap .You can use it to wrap non-rectangular or circular chocolate products.
 Apart from above techniques you can also refer to some chocolates wrapping to styles to improve the look .The chocolate wrapping style of choice will depend on the type of chocolate you intend to pack.
 Pleat wrapping gathers film around a product and then uses a lable to seal the wrap. Pleat wrapping is mostly used for circular non rectangular products such as chocolates or cheese .Usually the pack is lifted through the film or paper which is then cut . An iris is then used to form the pattern of pleats before a self adhesive label is used to seal pack.
+
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Pleat.jfif)
 
 **Qualities of pleat  wrapping system:**
