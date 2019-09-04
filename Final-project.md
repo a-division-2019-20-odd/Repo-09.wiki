@@ -32,7 +32,7 @@ The wrapping machine was intended to replace the people wrapping the chocolate b
  This involves the use of one or two reels of film to form around the chocolate. You may use a loose piece of film or cover and then shrink it tight by applying heat. The wrapping material in use can be of low-density polypropylene material with a thickness of about 30 to 120 microns.
 
 *  **Fold Wrapping:**
- In this case, the machine wraps a paper around the chocolate without a heat seal. It is a wrapping method you can employ when you think there is a danger of heat destroying the chocolate.
+ In this case, the machine wraps a paper around the chocolate without a heat seal. It is a wrapping method you can employ when you think there is a danger of heat destroying the chocolate as it is of just folding the paper around the chocolate.
 
 *  **Twist Wrapping:**
  It involves twisting the ends of the chocolate wrapper to seal it or cover it. You will use stiff cover that can produce a crackling sound whenever you unwrap the chocolate.
