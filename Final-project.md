@@ -159,7 +159,7 @@ The principle of over wrapping is that the product is pushed through a sheet of 
 
 **Double Twist Protected Twist wrapping machine:**
 
-
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/CHD.jfif)
 
 **Product dimensions**
 - Length: 20 – 45 mm
