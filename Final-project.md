@@ -282,11 +282,12 @@ Target applications are smaller multipacks.
 |9|Ramp|It is a sloping surface joining two different levels, as at the entrance or between floors of the building.|https://en.wikipedia.org|
 
 **References:**
-[1] https://www.saintytee.com
-[2]https://www.amp-rose.com
-[3]https://www.indiamart.com/proddetail/single-twist-candy-wrapping-machine-7619268597.html
-[4]https://en.wikipedia.org/wiki/Packaging_machinery
-[5]https://www.alibaba.com
-[6]https://www.theegarten-pactec.de/packaging-machine/chd
-[7]https://www.loeschpack.com
+
+* [1] https://www.saintytee.com
+* [2]https://www.amp-rose.com
+* [3]https://www.indiamart.com/proddetail/single-twist-candy-wrapping-machine-7619268597.html
+* [4]https://en.wikipedia.org/wiki/Packaging_machinery
+* [5]https://www.alibaba.com
+* [6]https://www.theegarten-pactec.de/packaging-machine/chd
+* [7]https://www.loeschpack.com
 
