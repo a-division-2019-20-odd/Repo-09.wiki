@@ -104,7 +104,7 @@ Twist wrappers are almost exclusively found in the confectionery industry where 
 **Features:**
 * 	**Quality:** Best quality packaging machine at most competitive price from the world renowned packaging machines manufacturer and exporter from India. Best quality mechanical & electronics parts are used for long durability of the machine Stringent quality control to ensure 100 % customer satisfaction
 * 	**Production:** It is done under advanced state of the art manufacturing facility and improvised technology.
-* 	**Design:** Latest high-tech design for best outlook as well as performance.Sturdy design for continuous 24 x 7 running of packing machine
+* 	**Design:** Latest high-tech design for best outlook as well as performance.Strong and well built design for continuous 24 x 7 running of packing machine
 * 	**Operation:** Packaging equipment is simple in design and hence easy to operate and maintain
 * 	**Safety:** All product contact parts of packaging machine are made-up of food grade materials
 * 	**Acceptance:** Very well accepted by customers from more than 100 countries globally
@@ -114,7 +114,7 @@ Twist wrappers are almost exclusively found in the confectionery industry where 
 **Functions:**
 
 *   Using Computer controller system, touch screen automatic computer control can adjust the various sizes of packaging quickly and easily
-*   Multi-zone temperature control device, the touch screen can be arbitrarily set, good packaging and high-quality sealing to ensure product good quality packaging
+*   Multi-zone temperature control device, the touch screen can be set for good packaging and high-quality sealing to ensure product good quality packaging
 *   High filling efficiency of the feeding plate (plate diameter 1050 mm)
 *   High-speed automatic splice
 *   Mechanical failure automatic alarm display, easy operation and easy maintenance
