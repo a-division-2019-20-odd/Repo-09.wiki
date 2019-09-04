@@ -51,10 +51,7 @@ The wrapping machine was intended to replace the people wrapping the chocolate b
 * 	More efficient
 * 	Tight packaging
 * 	Excellent wrapping quality
-* 	Special models for special products shapes and properties
-* 	Extremely gentle product handling
 * 	Reduce manual work 
-* 	Tear thread with gripping end for easy opening
 * 	Very fast 
 * 	Easy to use 
 * 	Flexible
@@ -236,7 +233,7 @@ Height: 1900 mm
 -Twested on both side of chocolate automatically  show in below figure.
 
 
-**Some of the examples are:**
+**Other examples are:**
 
 **“Horizontal form fill seal machine: FCB”**
 High performance horizontal form fill seal machine for primary packaging of chocolate bars.
