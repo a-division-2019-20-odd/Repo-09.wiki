@@ -18,21 +18,27 @@ Design a machine which is hygienic   , ecofriendly ,efficient and portable in na
 CONSTRAINTS
 
 1.What should be the size of the chocolate wrapping machine?
+
 ANS- 2*4 ft
 
 2.What is the budget for chocolate wrapping machine(cost)?
+
 ANS- 4000/- Rs only
 
 3.Should the machine be fully automatic or semiautomatic?
+
 ANS- Fully automatic
 
 4.How many chocolates should be wrapped   in a minute?
+
 ANS- 1 chocolate/min
 
 5. For which shape of chocolate the , wrapping machine to be manufactured?
+
 ANS- Cylindrical bars of chocolate
 
 6. From which material should the chocolate be wrapped?
+
 ANS- Thin aluminium foil
 
 PROBLEM DEFINITION 1.2
@@ -42,12 +48,15 @@ Design a machine which is hygienic , ecofriendly, efficient, portable with dimen
 FUNCTIONS
 
 1.What should be the indication for process of completion?
+
 ANS- Buzzer
 
 2.What should be the indication for shortage of wrapping material?
+
 ANS- Bell sound
 
 3. Type of chocolate wrapping machine be manufactured?
+
 ANS-   Double twist wrapping machine
 
 PROBLEM DEFINITION 1.3
