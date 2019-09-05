@@ -11,11 +11,13 @@ RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE
 2.Ecofriendly
 3.Efficient
 4.Portable
+
 PROBLEM DEFINITION 1.1
+
 Design a machine which is hygienic   , ecofriendly ,efficient and portable in nature
 CONSTRAINTS
 1.What should be the size of the chocolate wrapping machine?
-ANS- 2*4 in ft
+ANS- 2*4 ft
 2.What is the budget for chocolate wrapping machine(cost)?
 ANS- 4000/- Rs only
 3.Should the machine be fully automatic or semiautomatic?
@@ -23,7 +25,7 @@ ANS- Fully automatic
 4.How many chocolates should be wrapped   in a minute?
 ANS- 1 chocolate/min
 5. For which shape of chocolate the , wrapping machine to be manufactured?
-ANS- Cylinderial bars of chocolate
+ANS- Cylindrical bars of chocolate
 6. From which material should the chocolate be wrapped?
 ANS- Thin aluminium foil
 PROBLEM DEFINITION 1.2
