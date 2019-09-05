@@ -1,10 +1,9 @@
-_**‘A’ DIVISION PROBLEM DEFINITION FOR NEED STATEMENT OF  CHOCOLATE WRAPPING MACHINE BY GROUP 9 TEAM**_
+# _**‘A’ DIVISION PROBLEM DEFINITION FOR NEED STATEMENT OF  CHOCOLATE WRAPPING MACHINE BY GROUP 9 TEAM**_
+
 _**OBJECTIVES**_
-OBJECTIVES   |	HYGIENIC| ECOFRIENDLY |	PORTABLE   |	EFFICIENT |	SCORE  |
-HYGIENIC     |	-	| 1	      |       1    |         1    |     3      |
-ECOFRIENDLY  |	0	|-	      |       1    |         1    |     2      |
-PORTABLE     |  0       |	0     |	-          |              |     0      |
-EFFICIENT    |	0	| 1	      |     0      |        -     |     1      |
+
+***
+
 
 RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE
 1.Hygienic
