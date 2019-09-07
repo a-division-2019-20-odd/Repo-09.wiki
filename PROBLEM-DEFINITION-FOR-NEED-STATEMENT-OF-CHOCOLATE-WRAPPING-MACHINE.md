@@ -19,16 +19,16 @@ _**OBJECTIVES**_
 
 **RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE**
 
-* Hygienic
-* Eco-friendly
-* Efficient
-* Portable
+1.  Hygienic
+1.  Eco-friendly
+1.  Efficient
+1.  Portable
 
 **PROBLEM DEFINITION 1.1**
 
 Design a machine which is hygienic , eco-friendly ,efficient and portable in nature
 
-**CONSTRAINTS**
+_**CONSTRAINTS**_
 
 1.What should be the size of the chocolate wrapping machine?
 
@@ -54,11 +54,11 @@ ANS- Cylindrical bars of chocolate
 
 ANS- Thin aluminium foil
 
-PROBLEM DEFINITION 1.2
+**PROBLEM DEFINITION 1.2**
 
 Design a machine which is hygienic , eco-friendly, efficient, portable with dimensions 2*4 ft with the budget of Rs 4000/- which is fully automatic and wraps 1 chocolate/min with thin aluminium foil having chocolate cylindrical in shape
 
-FUNCTIONS
+_**FUNCTIONS**_
 
 1.What should be the indication for process of completion?
 
@@ -72,6 +72,6 @@ ANS- Light signal
 
 ANS-   Double twist wrapping machine
 
-PROBLEM DEFINITION 1.3
+**PROBLEM DEFINITION 1.3**
 
 Design a machine which is hygienic , eco-friendly, efficient, portable with dimensions 2*4 in fts within budget 4000/- Rs. which is fully automatic and wraps 1 chocolate/min with thin aluminium foil having chocolate cylindrical in shape and  process of completion and shortage of wrapping material should be indicated  with buzzer and light signal respectively by sensing through sensor and wraps in double twist wrapping way.
