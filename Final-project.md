@@ -278,3 +278,5 @@ Target applications are smaller multipacks.
 
 The cost estimation of our chocolate wrapping machine is about 4000 rupees.
 
+THANK YOU
+
