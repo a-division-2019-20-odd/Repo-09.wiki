@@ -101,3 +101,5 @@ _**FUNCTIONS:**_
 **PROBLEM DEFINITION 1.3**
 
 Design a machine which is hygienic , eco-friendly, efficient, portable with dimensions 2*4 in fts within budget 4000/- Rs. which is fully automatic and wraps 1 chocolate/min with thin aluminium foil having chocolate cylindrical in shape and  process of completion and shortage of wrapping material should be indicated  with buzzer and light signal respectively by sensing through sensor and wraps in double twist wrapping way.
+
+THANK YOU
