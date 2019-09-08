@@ -4,40 +4,49 @@
 
 **Client**-Mrs.Neha.M.K
 
+**Analysis made with the client about the machine:**
 
-1.What should be the size of the chocolate wrapping machine?
+1.What safety features should the machine follow?
+
+ANS- Hygienic,Eco-friendly
+
+2.Should the machine be portable or fixed?
+
+ANS-Portable
+
+3.What should be the size of the chocolate wrapping machine?
 
 ANS- 2*4 ft
 
-2.What is the budget for chocolate wrapping machine(cost)?
+4.What is the budget for chocolate wrapping machine(cost)?
 
 ANS- Rs 4000/-  only
 
-3.Should the machine be fully automatic or semiautomatic?
+5.Should the machine be fully automatic or semiautomatic?
 
 ANS- Fully automatic
 
-4.How many chocolates should be wrapped in a minute?
+6.How many chocolates should be wrapped in a minute?
 
 ANS- 1 chocolate/min
 
-5. For which shape of chocolate the , wrapping machine to be manufactured?
+7. For which shape of chocolate the , wrapping machine to be manufactured?
 
 ANS- Cylindrical bars of chocolate
 
-6. From which material should the chocolate be wrapped?
+8. From which material should the chocolate be wrapped?
 
 ANS- Thin aluminium foil
 
-7.What should be the indication for process of completion?
+9.What should be the indication for process of completion?
 
 ANS- Buzzer
 
-8.What should be the indication for shortage of wrapping material?
+10.What should be the indication for shortage of wrapping material?
 
 ANS- Light signal
 
-9. What is the type of chocolate wrapping machine be manufactured?
+11. What is the type of chocolate wrapping machine be manufactured?
 
 ANS-   Double twist wrapping machine
 
@@ -57,13 +66,13 @@ _**OBJECTIVES**_
 |HYGIENIC|-|1|1|1|3|
 |ECO-FRIENDLY|0|-|1|1|2|
 |PORTABLE|0|0|-|0|0|
-|EFFICIENT|0|0|1|-|1|
+|EFFICIENCY|0|0|1|-|1|
 
 **RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE**
 
 1.  Hygienic
 1.  Eco-friendly
-1.  Efficient
+1.  Efficiency
 1.  Portable
 
 **PROBLEM DEFINITION 1.1**
