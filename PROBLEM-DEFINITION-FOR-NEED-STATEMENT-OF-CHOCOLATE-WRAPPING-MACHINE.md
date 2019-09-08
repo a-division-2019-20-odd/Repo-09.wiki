@@ -1,7 +1,9 @@
 # _**‘A’ DIVISION PROBLEM DEFINITION FOR NEED STATEMENT OF  CHOCOLATE WRAPPING MACHINE BY GROUP 9 TEAM**_
 
-**Designers-**Praveena,Kartik.A.K,Vishal,Akshay
-**Client-**Mrs.Neha.M.K
+**Designers**-Praveena,Kartik.A.K,Vishal,Akshay
+
+**Client**-Mrs.Neha.M.K
+
 
 1.What should be the size of the chocolate wrapping machine?
 
