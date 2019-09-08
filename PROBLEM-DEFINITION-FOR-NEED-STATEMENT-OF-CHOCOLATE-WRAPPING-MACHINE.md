@@ -1,5 +1,45 @@
 # _**‘A’ DIVISION PROBLEM DEFINITION FOR NEED STATEMENT OF  CHOCOLATE WRAPPING MACHINE BY GROUP 9 TEAM**_
 
+Designers-Praveena,Kartik.A.K,Vishal,Akshay
+
+
+1.What should be the size of the chocolate wrapping machine?
+
+ANS- 2*4 ft
+
+2.What is the budget for chocolate wrapping machine(cost)?
+
+ANS- Rs 4000/-  only
+
+3.Should the machine be fully automatic or semiautomatic?
+
+ANS- Fully automatic
+
+4.How many chocolates should be wrapped in a minute?
+
+ANS- 1 chocolate/min
+
+5. For which shape of chocolate the , wrapping machine to be manufactured?
+
+ANS- Cylindrical bars of chocolate
+
+6. From which material should the chocolate be wrapped?
+
+ANS- Thin aluminium foil
+
+7.What should be the indication for process of completion?
+
+ANS- Buzzer
+
+8.What should be the indication for shortage of wrapping material?
+
+ANS- Light signal
+
+9. What is the type of chocolate wrapping machine be manufactured?
+
+ANS-   Double twist wrapping machine
+
+
 _**OBJECTIVES**_
 
 
@@ -30,29 +70,12 @@ Design a machine which is hygienic , eco-friendly ,efficient and portable in nat
 
 _**CONSTRAINTS**_
 
-1.What should be the size of the chocolate wrapping machine?
-
-ANS- 2*4 ft
-
-2.What is the budget for chocolate wrapping machine(cost)?
-
-ANS- Rs 4000/-  only
-
-3.Should the machine be fully automatic or semiautomatic?
-
-ANS- Fully automatic
-
-4.How many chocolates should be wrapped in a minute?
-
-ANS- 1 chocolate/min
-
-5. For which shape of chocolate the , wrapping machine to be manufactured?
-
-ANS- Cylindrical bars of chocolate
-
-6. From which material should the chocolate be wrapped?
-
-ANS- Thin aluminium foil
+1. Size is 2*4 ft
+2. Cost of the machine is Rs.4000/-
+3. The machine should be fully automatic
+4. It should produce 1 chocolate/min
+5.Shape of the chocolate is cylindrical
+6.It should be wrapped with thin aluminium foil
 
 **PROBLEM DEFINITION 1.2**
 
@@ -60,17 +83,9 @@ Design a machine which is hygienic , eco-friendly, efficient, portable with dime
 
 _**FUNCTIONS**_
 
-1.What should be the indication for process of completion?
-
-ANS- Buzzer
-
-2.What should be the indication for shortage of wrapping material?
-
-ANS- Light signal
-
-3. What is the type of chocolate wrapping machine be manufactured?
-
-ANS-   Double twist wrapping machine
+1. Indication of the process of completion by buzzer
+2. Indication for the shortage of wrapping material by light signal
+3. Should wrap the chocolate by double twist method
 
 **PROBLEM DEFINITION 1.3**
 
