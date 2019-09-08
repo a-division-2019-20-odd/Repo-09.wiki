@@ -4,7 +4,7 @@
 
 **Client**-Mrs.Neha.M.K
 
-**Analysis made with the client about the machine:**
+**ANALYSIS MADE WITH THE CLIENT ABOUT THE MACHINE:**
 
 1.What safety features should the machine follow?
 
@@ -51,7 +51,7 @@ ANS- Light signal
 ANS-   Double twist wrapping machine
 
 
-_**OBJECTIVES**_
+_**OBJECTIVES:**_
 
 
 ***
@@ -68,7 +68,7 @@ _**OBJECTIVES**_
 |PORTABLE|0|0|-|0|0|
 |EFFICIENCY|0|0|1|-|1|
 
-**RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE**
+**RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE:**
 
 1.  Hygienic
 1.  Eco-friendly
@@ -79,7 +79,7 @@ _**OBJECTIVES**_
 
 Design a machine which is hygienic , eco-friendly ,efficient and portable in nature
 
-_**CONSTRAINTS**_
+_**CONSTRAINTS:**_
 
 1. Size is 2*4 ft
 2. Cost of the machine is Rs.4000/-
@@ -92,7 +92,7 @@ _**CONSTRAINTS**_
 
 Design a machine which is hygienic , eco-friendly, efficient, portable with dimensions 2*4 ft with the budget of Rs 4000/- which is fully automatic and wraps 1 chocolate/min with thin aluminium foil having chocolate cylindrical in shape
 
-_**FUNCTIONS**_
+_**FUNCTIONS:**_
 
 1. Indication of the process of completion by buzzer
 2. Indication for the shortage of wrapping material by light signal
