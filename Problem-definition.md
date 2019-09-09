@@ -11,4 +11,17 @@ USERS: CUSTOMERS
 
 |SL. NO|QUESTIONS|ANSWERS|OBJECTIVES|CONSTRAINTS|FUNCTIONS|
 |---|---|---|---|---|---|
-|1|
+|1|Should the machine automated or semi-automated?|Semi-automated|Yes|-|-|
+|2|Should the machine be fixed or portable?|Portable|Yes|-|-|
+|3|What should be the size of the machine?|90*30*30 cm|-|Yes|-|
+|4|How is the chocolate wrapped?|Double-twisted|-|Yes|-|
+|5|Name the wrapping material.|Thin aluminium foil|-|Yes|-| 
+|6|For which shape of the chocolate, the machine should perform?|Cuboidal bars|-|Yes|-|
+|7|What is the size of the chocolate?|3*1*1 cm|-|Yes|-|
+|8|What should be the signal for fully loaded wrapping material?|Green light|-|-|Yes|
+|9|What should be the sign for the shortage of the wrapping material?|Red light|-|-|Yes|
+|10|How should be the packed output?|Firmly packed|Yes|-|-|
+|11|What should be the cost limit?|The cost should not exceed Rs. 4000|-|Yes|-|
+|12|What is the efficiency of the machine?|2 chocolates per minute|-|Yes|-|
+|13|What should be the indication for the completed process?|Buzzer sound|-|-|Yes|
+|14|
