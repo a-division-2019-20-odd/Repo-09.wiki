@@ -6,6 +6,7 @@
 
 **ANALYSIS MADE WITH THE CLIENT ABOUT THE MACHINE:**
 
+
 1.What features should the machine possess?
 
 ANS- 
