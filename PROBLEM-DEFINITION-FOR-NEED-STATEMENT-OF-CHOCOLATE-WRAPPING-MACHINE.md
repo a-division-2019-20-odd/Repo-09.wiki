@@ -8,51 +8,59 @@
 
 1.What safety features should the machine follow?
 
-ANS- Hygienic,Eco-friendly
+ANS- Eco-friendly.
 
 2.Should the machine be portable or fixed?
 
-ANS-Portable
+ANS-Portable.
 
 3.What should be the size of the chocolate wrapping machine?
 
-ANS- 2*4 ft
+ANS-90*30*30 cms(l*b*h).
 
 4.What is the budget for chocolate wrapping machine(cost)?
 
-ANS- Rs 4000/-  only
+ANS- Rs 4000/-  only.
 
 5.Should the machine be fully automatic or semiautomatic?
 
-ANS- Fully automatic
+ANS- Semi automatic.
 
 6.How many chocolates should be wrapped in a minute?
 
-ANS- 1 chocolate/min
+ANS- 2 chocolate/min.
 
-7. For which shape of chocolate the , wrapping machine to be manufactured?
+7. For which shape of chocolate the  wrapping machine to be manufactured?
 
-ANS- Cylindrical bars of chocolate
+ANS- Cuboidial bars of chocolate.
 
-8. From which material should the chocolate be wrapped?
+8. What is the size of the chocolate?
 
-ANS- Thin aluminium foil
+ANS- 3*1*1 cms(l*b*h).
 
-9.What should be the indication for process of completion?
+9. What is the type of the chocolate input?
 
-ANS- Buzzer
+ANS- Manually.
 
-10.What should be the indication for shortage of wrapping material?
+10. From which material should the chocolate be wrapped?
 
-ANS- Light signal
+ANS- Thin aluminium foil.
 
-11. What is the type of chocolate wrapping machine be manufactured?
+11.What should be the indication for process of completion?
 
-ANS-   Double twist wrapping machine
+ANS- Buzzer.
 
-12.How should be the wrapping done by the machine?
+12.What should be the indication for shortage of wrapping material?
 
-ANS- Perfectly firmed 
+ANS- Light signal.
+
+13. What is the type of chocolate wrapping machine be manufactured?
+
+ANS-   Double twist wrapping machine.
+
+14.How should be the wrapping done by the machine?
+
+ANS- Perfectly firmed. 
 
 _**OBJECTIVES:**_
 
@@ -97,9 +105,17 @@ Design a machine which is perfectly firmed , eco-friendly, efficient, portable w
 
 _**FUNCTIONS:**_
 
-1. Indication of the process of completion by buzzer
-2. Indication for the shortage of wrapping material by light signal
-3. Should wrap the chocolate by double twist method
+1. Turning on the machine.
+2. Sense the presence of the chocolate.
+3. Draw the wrapping material from the roll.
+4. Cutting the wrapping material with blade using delay function.
+5. Rolling the chocolate with wrapping material.
+6. Firm double twisting of the wrapping material. 
+7. Collecting the wrapped chocolate in the output bin.
+8. Indication of the process of completion by buzzer.
+9. Indication for the shortage of wrapping material by red light signal.
+10. Indication of fully loaded wrapping material in the machine by green light signal.
+
 
 **PROBLEM DEFINITION 1.3**
 
