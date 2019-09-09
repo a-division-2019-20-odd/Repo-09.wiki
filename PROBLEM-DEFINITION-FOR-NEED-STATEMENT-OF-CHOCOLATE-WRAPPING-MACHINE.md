@@ -50,6 +50,8 @@ ANS- Light signal
 
 ANS-   Double twist wrapping machine
 
+12.How should be the wrapping done by the machine?
+ANS- Perfectly firmed 
 
 _**OBJECTIVES:**_
 
