@@ -1,14 +1,14 @@
 # _**‘A’ DIVISION PROBLEM DEFINITION FOR NEED STATEMENT OF  CHOCOLATE WRAPPING MACHINE BY GROUP 9 TEAM**_
 
-**Designers**-Praveena,Kartik.A.K,Vishal,Akshay
+**Designers**-Praveena, Kartik A.K, Vishal, Akshay
 
-**Client**-Mrs.Neha.M.K
+**Client**-Mrs.Neha M.K
 
 **ANALYSIS MADE WITH THE CLIENT ABOUT THE MACHINE:**
 
-1.What safety features should the machine follow?
+1.What features should the machine possess?
 
-ANS- Eco-friendly.
+ANS- 
 
 2.Should the machine be portable or fixed?
 
@@ -22,9 +22,9 @@ ANS-90*30*30 cms(l*b*h).
 
 ANS- Rs 4000/-  only.
 
-5.Should the machine be fully automatic or semiautomatic?
+5.Should the machine be automated or semi-automated?
 
-ANS- Semi automatic.
+ANS- Semi-automated.
 
 6.How many chocolates should be wrapped in a minute?
 
@@ -52,15 +52,15 @@ ANS- Buzzer.
 
 12.What should be the indication for shortage of wrapping material?
 
-ANS- Light signal.
+ANS- Light signal(RED).
 
-13. What is the type of chocolate wrapping machine be manufactured?
+13. How is the chocolate wrapped?
 
-ANS-   Double twist wrapping machine.
+ANS- Double twisted.
 
 14.How should be the wrapping done by the machine?
 
-ANS- Perfectly firmed. 
+ANS-  Firmly packed.
 
 _**OBJECTIVES:**_
 
@@ -72,23 +72,23 @@ _**OBJECTIVES:**_
 
 
 
-|OBJECTIVES|FIRMNESS|ECO-FRIENDLY|PORTABLE|EFFICIENT|SCORE|
+|OBJECTIVES|SAFETY|FIRMNESS|PORTABLE|EASY TO USE|SCORE|
 |---|---|---|---|---|---|
-|FIRMNESS|-|1|1|1|3|
-|ECO-FRIENDLY|0|-|1|1|2|
+|SAFETY|-|1|1|1|3|
+|FIRMNESS|0|-|1|1|2|
 |PORTABLE|0|0|-|0|0|
-|EFFICIENCY|0|0|1|-|1|
+|EASY TO USE|0|0|1|-|1|
 
 **RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE:**
 
-1.  Firmness
-1.  Eco-friendly
-1.  Efficiency
-1.  Portable
+1.  Safety.
+1.  Firmness.
+1.  Easy to use.
+1.  Portable.
 
 **PROBLEM DEFINITION 1.1**
 
-Design a machine which is perfectly firmed , eco-friendly ,efficient and portable in nature
+Design a machine which is perfectly firmed, eco-friendly,efficient and portable in nature.
 
 _**CONSTRAINTS:**_
 
