@@ -16,7 +16,7 @@ ANS-Portable.
 
 3.What should be the size of the chocolate wrapping machine?
 
-ANS-90*30*30 cms(l*b*h).
+ANS-90 * 30 * 30 cms(l*b*h).
 
 4.What is the budget for chocolate wrapping machine(cost)?
 
@@ -36,7 +36,7 @@ ANS- Cuboidial bars of chocolate.
 
 8. What is the size of the chocolate?
 
-ANS- 3*1*1 cms(l*b*h).
+ANS- 3 * 1 * 1 cms(l*b*h).
 
 9. What is the type of the chocolate input?
 
