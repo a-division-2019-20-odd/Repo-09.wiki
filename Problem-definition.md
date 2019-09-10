@@ -25,3 +25,18 @@ USERS: CUSTOMERS
 |12|What should be the cost limit?|The cost should not exceed Rs. 4000|-|Yes|-|
 |13|What is the efficiency of the machine?|2 chocolates per minute|-|Yes|-|
 |14|What should be the indication for the completed process?|Buzzer sound|-|-|Yes|
+
+**OBEJECTIVES:**
+
+
+***
+
+
+
+
+|OBJECTIVES|SAFETY|FIRMNESS|PORTABLE|EASY TO USE|SCORE|
+|---|---|---|---|---|---|
+|SAFETY|-|1|1|1|3|
+|FIRMNESS|0|-|1|1|2|
+|PORTABLE|0|0|-|0|0|
+|EASY TO USE|0|0|1|-|1|
