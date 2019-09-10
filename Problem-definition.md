@@ -16,7 +16,7 @@ USERS: CUSTOMERS
 |3|What should be the size of the machine?|90 * 30 * 30 cm|-|Yes|-|
 |4|How is the chocolate wrapped?|Double-twisted|-|Yes|-|
 |5|Name the wrapping material.|Thin aluminium foil|-|Yes|-| 
-|6||What should be the signal for fully loaded wrapping material?|Green light|-|-|Yes|
+|6|What should be the signal for fully loaded wrapping material?|Green light|-|-|Yes|
 |7|What should be the sign for the shortage of the wrapping material?|Red light|-|-|Yes|
 |8|For which shape of the chocolate, the machine should perform?|Cuboidal bars|-|Yes|-|
 |9|What is the size of the chocolate?|3 * 1 * 1 cm|-|Yes|-|
