@@ -51,7 +51,7 @@ USERS: CUSTOMERS
 
 **PROBLEM DEFINITION 1.1**
 
-Design a machine which has the features of safety, firm wrapping, easy to use and must be portable .
+Design a semi-automated machine which has the features of safety, firm wrapping, easy to use and must be portable .
 
 **CONSTRAINTS:**
 
@@ -66,7 +66,7 @@ Design a machine which has the features of safety, firm wrapping, easy to use an
 
 **PROBLEM DEFINITION VERSION 1.2**
 
-Design a machine which has the features of safety, firm wrapping, easy to use and must be portable.The size of the machine should be 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted the the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine should be 2 chocolates/minute and the cost should not exceed Rs. 4000.
+Design a semi-automated machine which has the features of safety, firm wrapping, easy to use and must be portable.The size of the machine should be 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted the the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine should be 2 chocolates/minute and the cost should not exceed Rs. 4000.
 
 **FUNCTIONS:**
 
@@ -84,7 +84,7 @@ Design a machine which has the features of safety, firm wrapping, easy to use an
 
 **PROBLEM DEFINITION VERSION 1.3**
 
-Design a machine which has the features of safety, firm wrapping, easy to use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted at the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates/minute and the cost should not exceed Rs. 4000. The machine should start after the supply of power and display orange light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt and delivered to the container bin after the completion of the process. Once the whole process is done with, the buzzer alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a red light signal else the green light must be displayed.
+Design a semi-automated machine which has the features of safety, firm wrapping, easy to use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted at the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates/minute and the cost should not exceed Rs. 4000. The machine should start after the supply of power and display orange light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt and delivered to the container bin after the completion of the process. Once the whole process is done with, the buzzer alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a red light signal else the green light must be displayed.
 
 THANK YOU!  
 
