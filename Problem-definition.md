@@ -51,9 +51,19 @@ USERS: CUSTOMERS
 
 **PROBLEM DEFINITION 1.1**
 
-Design a machine which is perfectly firmed, eco-friendly,efficient and portable in nature.
+Design a machine which includes all the safety features, firm wrapping, easy to use and portable in nature.
 
 **CONSTRAINTS:**
+
+The size of the machine is 90 * 30 * 30 cm.
+The chocolate should be wrapped by aluminium foil.
+The wrapping should be done by double twisting.
+The chocolate should be of cuboidal bars.
+The size of the chocolate should be 3 * 1 * 3 cm.
+The size of the wrapping material per chocolate is 7 * 5 cm.
+The cost of the machine should not exceed Rs. 4000.
+The efficiency of the machine is 2 chocolates per minute.
+
 
 
 
