@@ -64,8 +64,9 @@ Design a machine which includes all the safety features, firm wrapping, easy to 
 1. The cost of the machine should not exceed Rs. 4000.
 1. The efficiency of the machine is 2 chocolates per minute.
 
+**PROBLEM DEFINITION VERSION 1.2**
 
-
+Design a machine which includes all the safety features, firm wrapping, easy to use and portable in nature.The size of the machine should be 90 * 30 * 30 cm.The chocolate should be wrapped by aluminium foil through double twisting  of cuboidal bars of chocolate.The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm.The efficiency of the machine should be 2 chocolates per minute and the cost should not exceed Rs. 4000.
 
 
 
