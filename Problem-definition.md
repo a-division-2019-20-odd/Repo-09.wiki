@@ -82,7 +82,11 @@ Design a machine which includes all the safety features, firm wrapping, easy to 
 1. The shortage of the wrapping material should be indicated by red light.
 1. Once the wrapping material is fully loaded it should indicate with green light.
 
+**PROBLEM DEFINITION VERSION 1.3**
 
+Design a machine which has the features of safety, firmness, ease of use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted at the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates per minute and the cost should not exceed Rs. 4000. The machine should start after the supply of power and display orange light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt and delivered to the container bin after the completion of the process. Once the whole process is done with, the buzzer alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a red light signal else the green light must be displayed.
+
+THANK YOU!  
 
 
 
