@@ -40,3 +40,14 @@ USERS: CUSTOMERS
 |FIRMNESS|0|-|1|1|2|
 |PORTABLE|0|0|-|0|0|
 |EASY TO USE|0|0|1|-|1|
+
+**RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE:**
+
+1.  Safety.
+1.  Firmness.
+1.  Easy to use.
+1.  Portable.
+
+**PROBLEM DEFINITION 1.1**
+
+Design a machine which is perfectly firmed, eco-friendly,efficient and portable in nature.
