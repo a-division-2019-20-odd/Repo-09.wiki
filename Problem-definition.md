@@ -41,6 +41,7 @@ USERS: CUSTOMERS
 |PORTABLE|0|0|-|0|0|
 |EASY TO USE|0|0|1|-|1|
 
+
 **RANK OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE:**
 
 1.  Safety.
@@ -51,3 +52,14 @@ USERS: CUSTOMERS
 **PROBLEM DEFINITION 1.1**
 
 Design a machine which is perfectly firmed, eco-friendly,efficient and portable in nature.
+
+**CONSTRAINTS:**
+
+
+
+
+
+
+
+
+
