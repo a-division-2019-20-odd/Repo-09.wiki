@@ -20,13 +20,13 @@ USERS: CUSTOMERS
 |7|What should be the sign for the shortage of the wrapping material?|Red light|-|-|Yes|
 |8|For which shape of the chocolate, the machine should perform?|Cuboidal bars|-|Yes|-|
 |9|What is the size of the chocolate?|3 * 1 * 1 cm|-|Yes|-|
-|10|What should be the size of the wrapping material per chocolate?|7 * 5 cms|-|Yes|-|
+|10|What should be the size of the wrapping material per chocolate?|7 * 5 cm|-|Yes|-|
 |11|How should be the packed output?|Firmly packed|Yes|-|-|
 |12|What should be the cost limit?|The cost should not exceed Rs. 4000|-|Yes|-|
-|13|What is the efficiency of the machine?|2 chocolates per minute|-|Yes|-|
+|13|What is the efficiency of the machine?|2 chocolates/minute|-|Yes|-|
 |14|What should be the indication for the completed process?|Buzzer sound|-|-|Yes|
 
-**OBEJECTIVES:**
+**OBJECTIVES:**
 
 
 ***
@@ -51,7 +51,7 @@ USERS: CUSTOMERS
 
 **PROBLEM DEFINITION 1.1**
 
-Design a machine which includes all the safety features, firm wrapping, easy to use and portable in nature.
+Design a machine which has the features of safety, firm wrapping, easy to use and must be portable .
 
 **CONSTRAINTS:**
 
@@ -66,7 +66,7 @@ Design a machine which includes all the safety features, firm wrapping, easy to 
 
 **PROBLEM DEFINITION VERSION 1.2**
 
-Design a machine which includes all the safety features, firm wrapping, easy to use and portable in nature.The size of the machine should be 90 * 30 * 30 cm.The chocolate should be wrapped by aluminium foil through double twisting  of cuboidal bars of chocolate.The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm.The efficiency of the machine should be 2 chocolates per minute and the cost should not exceed Rs. 4000.
+Design a machine which has the features of safety, firm wrapping, easy to use and must be portable.The size of the machine should be 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted the the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine should be 2 chocolates/minute and the cost should not exceed Rs. 4000.
 
 **FUNCTIONS:**
 
@@ -84,7 +84,7 @@ Design a machine which includes all the safety features, firm wrapping, easy to 
 
 **PROBLEM DEFINITION VERSION 1.3**
 
-Design a machine which has the features of safety, firmness, ease of use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted at the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates per minute and the cost should not exceed Rs. 4000. The machine should start after the supply of power and display orange light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt and delivered to the container bin after the completion of the process. Once the whole process is done with, the buzzer alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a red light signal else the green light must be displayed.
+Design a machine which has the features of safety, firmness, ease of use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted at the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates/minute and the cost should not exceed Rs. 4000. The machine should start after the supply of power and display orange light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt and delivered to the container bin after the completion of the process. Once the whole process is done with, the buzzer alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a red light signal else the green light must be displayed.
 
 THANK YOU!  
 
