@@ -68,6 +68,20 @@ Design a machine which includes all the safety features, firm wrapping, easy to 
 
 Design a machine which includes all the safety features, firm wrapping, easy to use and portable in nature.The size of the machine should be 90 * 30 * 30 cm.The chocolate should be wrapped by aluminium foil through double twisting  of cuboidal bars of chocolate.The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm.The efficiency of the machine should be 2 chocolates per minute and the cost should not exceed Rs. 4000.
 
+**FUNCTIONS:**
+
+1. The machine should start after the supply of power.
+1. The machine should display orange light once it start.
+1. The machine should sense the presence of chocolate in the machine.
+1. The machine should draw the wrapping foil on the chocolate.
+1. The wrapping foil should be cut in the respective size.
+1. The chocolate should be rolled along with the wrapping foil through conveyor belt.
+1. The chocolate should be twisted at its ends.
+1. The wrapped chocolate should be delivered to the container bin.
+1. The user should be alerted by buzzer sound once the wrapping is completed.
+1. The shortage of the wrapping material should be indicated by red light.
+1. Once the wrapping material is fully loaded it should indicate with green light.
+
 
 
 
