@@ -70,7 +70,6 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 **FUNCTIONS:**
 
-1. The machine should start after the supply of power.
 1. The machine should display light signal once it starts.
 1. The machine should sense the presence of chocolate in the machine.
 1. The machine should draw the wrapping foil on the chocolate.
