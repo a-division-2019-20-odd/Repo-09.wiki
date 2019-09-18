@@ -14,7 +14,7 @@
 |1|Should the machine automated or semi-automated?|Semi-automated|Yes|-|-|
 |2|Should the machine be fixed or portable?|Portable|Yes|-|-|
 |3|What should be the size of the machine?|90 * 30 * 30 cm|-|Yes|-|
-|4|How is the chocolate wrapped?|Double-twisted|-|Yes|-|
+|4|How is the chocolate wrapped?|Double-twisted|-|-|Yes|
 |5|Name the wrapping material.|Thin aluminium foil|-|Yes|-| 
 |6|What should be the signal for fully loaded wrapping material?|light signal|-|-|Yes|
 |7|What should be the sign for the shortage of the wrapping material?|light signal|-|-|Yes|
@@ -57,7 +57,6 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 1. The size of the machine is 90 * 30 * 30 cm.
 1. The chocolate should be wrapped by aluminium foil.
-1. The wrapping should be done by twisting at its either ends.
 1. The chocolate should be of cuboidal bars.
 1. The size of the chocolate should be 3 * 1 * 3 cm.
 1. The size of the wrapping material per chocolate is 7 * 5 cm.
@@ -66,7 +65,7 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 **PROBLEM DEFINITION VERSION 1.2**
 
-Design a semi-automated machine which has the features of safety, firm wrapping, easy to use and must be portable.The size of the machine should be 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted the the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine should be 2 chocolates/minute and the cost should not exceed Rs. 4000.
+Design a semi-automated machine which has the features of safety, firm wrapping, easy to use and must be portable.The size of the machine should be 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine should be 2 chocolates/minute and the cost should not exceed Rs. 4000.
 
 **FUNCTIONS:**
 
@@ -83,7 +82,7 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 **PROBLEM DEFINITION VERSION 1.3**
 
-Design a semi-automated machine which has the features of safety, firm wrapping, easy to use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil and twisted at the either ends. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates/minute and the cost should not exceed Rs. 4000. The machine should display light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt and delivered to the container bin after the completion of the process. Once the whole process is done with, it alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a light signal else the different light must be displayed.
+Design a semi-automated machine which has the features of safety, firm wrapping, easy to use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates/minute and the cost should not exceed Rs. 4000. The machine should display light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt through double twisting and delivered to the container bin after the completion of the process. Once the whole process is done with, it alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a light signal else the different light must be displayed.
 
 THANK YOU!  
 
