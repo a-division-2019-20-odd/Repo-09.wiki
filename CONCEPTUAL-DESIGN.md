@@ -70,6 +70,8 @@ Main functions of the machine:
 
 **FUNCTION TREE:**
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/FUNCTION%20TREE2.png)
+
 **TASK 2.3.2:**
 
 **GLASS BOX:**
