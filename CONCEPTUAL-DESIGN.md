@@ -24,3 +24,29 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 |4) Adding chocolate|3) Display light|
 | |5) Accept Chocolate|
 | |6) Read the chocolate|
+
+2) **PROCESSING:**
+
+
+***
+|USER INPUT|MACHINE OUTPUT|
+|---|---|
+| |1) Sense the chocolate|
+| |2) Roll the chocolate|
+| |3) Cut the wrap|
+| |4) Twist the wrap|
+| |5) Alert the user|
+
+3) **DISPENSING:**
+
+
+***
+|USER INPUT|MACHINE OUTPUT|
+|---|---|
+|5) Collect the wrapped chocolate|1) Carry the chocolate|
+|6) Turn off|2) Transfer/Deliver the chocolate to the bin|
+| |3) Read the process|
+| |4) Alert the user|
+| |7) Accept the input|
+| |8) Read the input|
+| |9) Turn off|
