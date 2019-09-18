@@ -14,13 +14,13 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 |ENERGY|Electrical energy|Light, Sound energy|
 |MATERIAL|Chocolate, Wrapping material|Wrapped chocolate|
 
-1) STARTING:
+1) **STARTING:**
 
 
 ***
 |USER INPUT|MACHINE OUTPUT|
 |---|---|
-|1) Supply power|2)Accept power|
-|4)Adding chocolate|3)Display light|
-| |5)Accept Chocolate|
-| |6)Read the chocolate|
+|1) Supply power|2) Accept power|
+|4) Adding chocolate|3) Display light|
+| |5) Accept Chocolate|
+| |6) Read the chocolate|
