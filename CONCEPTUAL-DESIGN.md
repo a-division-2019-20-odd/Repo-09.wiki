@@ -63,3 +63,15 @@ Main functions of the machine:
 1. Starting.
 1. Processing.
 1. Dispensing.
+
+**TASK 2.3.1:**
+
+**FUNCTION TREE:**
+
+**TASK 2.3.2:**
+
+**GLASS BOX:**
+
+**TASK 2.3.3:**
+
+**MORPHOLOGICAL CHART:**
