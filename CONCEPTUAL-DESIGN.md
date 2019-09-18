@@ -14,7 +14,9 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 |ENERGY|Electrical energy|Light, Sound energy|
 |MATERIAL|Chocolate, Wrapping material|Wrapped chocolate|
 
-**BLACK BOX MODEL: **
+
+**BLACK BOX MODEL:**
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/BLACK%20BOX.png)
 
 
 1) **STARTING:**
