@@ -8,6 +8,13 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 
 ***
+
+
+
+
+
+
+
 |TYPE OF INFORMATION|INPUTS|OUTPUTS|
 |ENERGY|Electrical energy|Light, Sound energy|
 |MATERIAL|Chocolate, Wrapping material|Wrapped chocolate|
