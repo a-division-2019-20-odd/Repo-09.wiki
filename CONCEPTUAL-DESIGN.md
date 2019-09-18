@@ -82,4 +82,3 @@ Main functions of the machine:
 
 **MORPHOLOGICAL CHART:**
 
-![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/FUNCTIONS.docx)
