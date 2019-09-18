@@ -17,7 +17,7 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 **BLACK BOX MODEL:**
 
-
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/BLACK%20BOX2.png)
 
 1) **STARTING:**
 
