@@ -74,7 +74,7 @@ Main functions of the machine:
 
 **GLASS BOX:**
 
-
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Glass%20box4.png)
 
 **TASK 2.3.3:**
 
