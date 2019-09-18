@@ -14,6 +14,8 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 |ENERGY|Electrical energy|Light, Sound energy|
 |MATERIAL|Chocolate, Wrapping material|Wrapped chocolate|
 
+**BLACK BOX MODEL: **
+
 
 1) **STARTING:**
 
@@ -53,3 +55,11 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 | |7) Accept the input|
 | |8) Read the input|
 | |9) Turn off|
+
+**TASK 2.3:**
+
+Main functions of the machine:
+
+1. Starting.
+1. Processing.
+1. Dispensing.
