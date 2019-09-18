@@ -14,6 +14,7 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 |ENERGY|Electrical energy|Light, Sound energy|
 |MATERIAL|Chocolate, Wrapping material|Wrapped chocolate|
 
+
 1) **STARTING:**
 
 
@@ -24,6 +25,7 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 |4) Adding chocolate|3) Display light|
 | |5) Accept Chocolate|
 | |6) Read the chocolate|
+
 
 2) **PROCESSING:**
 
@@ -36,6 +38,7 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 | |3) Cut the wrap|
 | |4) Twist the wrap|
 | |5) Alert the user|
+
 
 3) **DISPENSING:**
 
