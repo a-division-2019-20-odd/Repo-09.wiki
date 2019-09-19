@@ -61,13 +61,15 @@ Main functions of the machine:
 ***
 |USER INPUT|MACHINE OUTPUT|
 |---|---|
-|5) Collect the wrapped chocolate|1) Carry the chocolate|
-|6) Turn off|2) Transfer/Deliver the chocolate to the bin|
-| |3) Read the process|
-| |4) Alert the user|
-| |7) Accept the input|
-| |8) Read the input|
-| |9) Turn off|
+| |12) Carry the chocolate|
+| |13) Transfer/Deliver the chocolate to the bin|
+| |14) Read the process|
+| |15) Alert the user|
+|16) Collect the wrapped chocolate| |
+|17) Turn off| |
+| |18) Accept the input|
+| |19) Read the input|
+| |20) Turn off|
 
 
 **TASK 2.3.1:**
