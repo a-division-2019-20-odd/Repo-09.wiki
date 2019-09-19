@@ -34,7 +34,8 @@ Main functions of the machine:
 ***
 |USER INPUT|MACHINE OUTPUT|
 |---|---|
-|1) Supply power|2) Accept power|
+|1) Supply power| |
+| |2)Get started| 
 |4) Adding chocolate|3) Display light|
 | |5) Accept Chocolate|
 | |6) Read the chocolate|
