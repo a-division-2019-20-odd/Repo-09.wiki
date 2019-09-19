@@ -49,11 +49,10 @@ Main functions of the machine:
 ***
 |USER INPUT|MACHINE OUTPUT|
 |---|---|
-| |1) Sense the chocolate|
-| |2) Roll the chocolate|
-| |3) Cut the wrap|
-| |4) Twist the wrap|
-| |5) Alert the user|
+| |8) Roll the chocolate|
+| |9) Cut the wrap|
+| |10) Twist the wrap|
+| |11) Alert the user|
 
 
 3) **DISPENSING:**
