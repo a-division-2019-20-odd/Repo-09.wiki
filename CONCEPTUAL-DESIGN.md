@@ -85,3 +85,11 @@ Main functions of the machine:
 **MORPHOLOGICAL CHART:**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Functions1.png)
+
+DESIGN 1
+
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/deswign%201.jpg)
+
+
+
+
