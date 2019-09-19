@@ -86,18 +86,20 @@ Main functions of the machine:
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Functions1.png)
 
-DESIGN 1
+**DESIGN 1**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/deswign%201.jpg)
 
-DESIGN 2
+**DESIGN 2**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%202.jpg)
 
-DESIGN 3
+**DESIGN 3**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%203.jpg)
 
-DESIGN 4
+**DESIGN 4**
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%204.jpg)
+
+THANK YOU
