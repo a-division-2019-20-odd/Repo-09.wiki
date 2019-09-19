@@ -94,4 +94,7 @@ DESIGN 2
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%202.jpg)
 
+DESIGN 3
+
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%203.jpg)
 
