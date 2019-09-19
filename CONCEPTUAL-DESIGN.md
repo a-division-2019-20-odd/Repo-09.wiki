@@ -90,6 +90,8 @@ DESIGN 1
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/deswign%201.jpg)
 
+DESIGN 2
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%202.jpg)
 
 
