@@ -24,11 +24,11 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 Main functions of the machine:
 
-1. Starting.
+1. Input process.
 1. Processing.
-1. Dispensing.
+1. Dispensing process.
 
-1) **STARTING:**
+1) **INPUT PROCESS:**
 
 
 ***
