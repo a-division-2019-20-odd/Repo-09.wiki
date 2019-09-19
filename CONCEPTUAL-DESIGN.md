@@ -36,9 +36,11 @@ Main functions of the machine:
 |---|---|
 |1) Supply power| |
 | |2)Get started| 
-|4) Adding chocolate|3) Display light|
-| |5) Accept Chocolate|
-| |6) Read the chocolate|
+| |3) Display light|
+|4) Add the chocolate||
+| |5) Sense the chocolate|
+| |6) Accept Chocolate|
+| |7) Read the chocolate|
 
 
 2) **PROCESSING:**
