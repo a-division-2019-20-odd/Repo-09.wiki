@@ -19,6 +19,15 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/BLACK%20BOX2.png)
 
+
+**TASK 2.3:**
+
+Main functions of the machine:
+
+1. Starting.
+1. Processing.
+1. Dispensing.
+
 1) **STARTING:**
 
 
@@ -58,13 +67,6 @@ Design a semi-automated machine which has the features of safety, firm wrapping,
 | |8) Read the input|
 | |9) Turn off|
 
-**TASK 2.3:**
-
-Main functions of the machine:
-
-1. Starting.
-1. Processing.
-1. Dispensing.
 
 **TASK 2.3.1:**
 
