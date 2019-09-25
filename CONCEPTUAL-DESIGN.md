@@ -86,9 +86,7 @@ Main functions of the machine:
 **TASK 2.3.3:**
 
 **MORPHOLOGICAL CHART:**
-
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Functions1.png)
-
 **DESIGN 1**
 
 
