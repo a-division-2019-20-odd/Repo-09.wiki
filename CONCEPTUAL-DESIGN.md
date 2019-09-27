@@ -89,5 +89,18 @@ Main functions of the machine:
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Functions1.png)
 **DESIGN 1**
 
+Chocolate enters through Funnel input, the machine senses the chocolate with Touch sensor, uses gravitational force to move ahead and gets sealed through both side and edge sealers and finnaly gives vibration after the completion of the process and displays green light. 
+
+**DESIGN 2**
+
+ Chocolate enters through Rectangular input, the machine senses the chocolate with IR sensor, the chocolate moves on a Conveyor belt, gets twisted on either ends by the dc motor and finally gives a buzzer sound after the completion of the process and displays red light.
+
+**DESIGN 3**
+
+Chocolate enters through Cylindrical input, the machine senses the chocolate with color sensor, the chocolate travels through the sliding ramp, gets twisted on either ends by the dc motor and finally gives a beep sound after the completion of the process and displays blue light.
+
+**DESIGN 4**
+
+Chocolate enters through open space, the machine senses through light sensor, the chocolate is pushed with spring loaded plank and gets sealed with heat sealers and cut them, finally gives the message via bluetooth and displays yellow light.
 
 THANK YOU
