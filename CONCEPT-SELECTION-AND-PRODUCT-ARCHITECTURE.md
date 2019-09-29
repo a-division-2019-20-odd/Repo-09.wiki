@@ -55,5 +55,6 @@ Best concept selected is **Design Idea 2**.
 **System interactions details(For above subsystems)**
 Interaction details:
 
-1. *Material interaction*:Chocolates and other packaging materials flow from one subsystem to another.
-2.*Energy interaction*:Energy interactions are acting between one subsystem to another.(Electrical energy is converted to mechanical energy through conveyer belt so that it carries the chocolate from one subsytem to another)
+1. **Material interaction**:Chocolates and other packaging materials flow from one subsystem to another.
+
+2.**Energy interaction**:Energy interactions are acting between one subsystem to another.(Electrical energy is converted to mechanical energy through conveyer belt so that it carries the chocolate from one subsytem to another)
