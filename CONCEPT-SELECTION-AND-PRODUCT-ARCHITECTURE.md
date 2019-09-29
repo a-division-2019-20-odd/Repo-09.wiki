@@ -49,7 +49,12 @@ Best concept selected is **Design Idea 2**.
 | |PORTABLE|2|The machine is heavy and space consuming and thus not portable easily.|
 | |EASY TO USE|4|The machine is easy to use as  the machine is semiautomatic and mechanism can be seen.|
 |3| | |DATUM|
-|4|SAFETY|9|
+|4|SAFETY|9|The machine is not safer as the sealing machine varies in its temperature and may cause melting of the chocolate.|
+| |FIRMNESS|6|The firmness of sealing of machine is high but increase in temperature may cause the foil to catch fire.|
+| |PORTABLE|2|The machine is not portable as it is large in size.|
+| |EASY TO USE|4|The machine is not easy to use as the heat may cause any sort to injury.|
+
+***
 **CLUSTERING OF SUBFUNCTION AND FUNCTIONS IN GLASSBOX/FUNCTION TREE**
 
 
@@ -59,10 +64,11 @@ Best concept selected is **Design Idea 2**.
 
 |Sl.no|SUBSYSTEM NAME|
 |---|---|
-|1|Insertion and sensing of chocolate|
-|2|Chocolate wrapping|
-|3|Collection of wrapped chocolate|
-|4|Indication of process completion|
+|1|Acquiring the foil piece from the wrapping bundle.|
+|2|Insertion and sensing of chocolate.|
+|3|Wrapping process of chocolate takes place.|
+|4|The wrapped chocolate is collected in dispensing bin.|
+
 ***
 
 ***
