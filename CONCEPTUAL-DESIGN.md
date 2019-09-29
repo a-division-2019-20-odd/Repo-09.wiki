@@ -104,5 +104,6 @@ Chocolate enters through Cylindrical input, the machine senses the chocolate wit
 **DESIGN 4**
 
 Chocolate enters through open space, the machine senses through light sensor, the chocolate is pushed with spring loaded plank and gets sealed with heat sealers and cut them, finally gives the message via bluetooth and displays yellow light.
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%204.jpg)
 
 THANK YOU
