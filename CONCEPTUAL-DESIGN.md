@@ -89,6 +89,7 @@ Main functions of the machine:
 **DESIGN 1**
 
 Chocolate enters through Funnel input, the machine senses the chocolate with Touch sensor, uses gravitational force to move ahead and gets sealed through both side and edge sealers and finnaly gives vibration after the completion of the process and displays green light. 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%201.jpg)
 
 **DESIGN 2**
 
