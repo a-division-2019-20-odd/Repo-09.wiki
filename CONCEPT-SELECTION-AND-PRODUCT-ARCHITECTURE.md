@@ -37,3 +37,18 @@ Best concept selected is **Design Idea 2**.
 
 
 **CLUSTERING OF SUBFUNCTION AND FUNCTIONS IN GLASSBOX/FUNCTION TREE**
+
+
+
+**IDENTIFIED LIST OF SUBSYSTEMS**
+***
+
+|Sl.no|SUBSYSTEM NAME|
+|---|---|
+|1|Insertion and sensing of chocolate|
+|2|Chocolate wrapping|
+|3|Collection of wrapped chocolate|
+|4|Indication of process completion|
+***
+
+***
