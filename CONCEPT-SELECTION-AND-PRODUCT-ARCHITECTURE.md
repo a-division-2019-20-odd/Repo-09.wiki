@@ -83,6 +83,6 @@ Interaction details:
 
 4.**Spatial interactions**:These are physical connections between one subsystem to another that defines the whole machine.
 
-***SYSTEM INTERACTION DETAILS TABLE(FOR  ALL THE ABOVE SUBSYSTEMS)***
+**SYSTEM INTERACTION DETAILS TABLE(FOR  ALL THE ABOVE SUBSYSTEMS)**
 
 
