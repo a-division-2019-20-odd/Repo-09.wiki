@@ -98,6 +98,7 @@ Chocolate enters through Funnel input, the machine senses the chocolate with Tou
 **DESIGN 3**
 
 Chocolate enters through Cylindrical input, the machine senses the chocolate with color sensor, the chocolate travels through the sliding ramp, gets twisted on either ends by the dc motor and finally gives a beep sound after the completion of the process and displays blue light.
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%203.jpg)
 
 **DESIGN 4**
 
