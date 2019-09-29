@@ -34,3 +34,6 @@
 |TOTAL|5|30|0|-11|
 
 Best concept selected is **Design Idea 2**.
+
+
+***CLUSTERING OF SUBFUNCTION AND FUNCTIONS IN GLASSBOX/FUNCTION TREE
