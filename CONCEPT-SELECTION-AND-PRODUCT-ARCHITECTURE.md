@@ -32,3 +32,5 @@
 |+ SCORE|13|30|0|6|
 |- SCORE|8|0|0|17|
 |TOTAL|5|30|0|-11|
+
+Best concept selected is **Design Idea 2**.
