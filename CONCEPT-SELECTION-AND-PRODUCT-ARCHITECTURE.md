@@ -61,4 +61,7 @@ Interaction details:
 
 3.**Data interactions**:Signals used between one subsystem to another will help the packaging of chocolate in systematic way.However the signals of one subsystem are linked to each other.
 
-4.**Special interactions**:These are physical connections between one subsystem to another that defines the whole machine.
+4.**Spatial interactions**:These are physical connections between one subsystem to another that defines the whole machine.
+
+***SYSTEM INTERACTION DETAILS TABLE(FOR  ALL THE ABOVE SUBSYSTEMS)***
+
