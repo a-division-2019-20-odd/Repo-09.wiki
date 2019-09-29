@@ -94,6 +94,7 @@ Chocolate enters through Funnel input, the machine senses the chocolate with Tou
 **DESIGN 2**
 
  Chocolate enters through Rectangular input, the machine senses the chocolate with IR sensor, the chocolate moves on a Conveyor belt, gets twisted on either ends by the dc motor and finally gives a buzzer sound after the completion of the process and displays red light.
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%202.jpg)
 
 **DESIGN 3**
 
