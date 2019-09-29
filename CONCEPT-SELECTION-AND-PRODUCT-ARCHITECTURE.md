@@ -41,12 +41,15 @@ Best concept selected is **Design Idea 2**.
 |DESIGN NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---|---|---|---|
 |1|SAFETY|9|As per safety of design 1 the chocolate may fall down due to gravity as there is no proper holder available.|
-| |FIRMNESS|6|There is no guarantee of the foil that it will hold the glue for a longer time and the glue may get dry due to different climatic conditions|
+| |FIRMNESS|6|There is no guarantee of the foil that it will hold the glue for a longer time and the glue may get dry due to different climatic conditions.|
 | |PORTABLE|2|Portability of machine is upto a small distance as machinery used is very heavy in nature.|
-| |EASY TO USE|4|The machine is easy to use as it doesn't requires more time|
-
-***
-
+| |EASY TO USE|4|The machine is easy to use as it doesn't requires more time.|
+|2|SAFETY|9|The design is more safer when compare to others as it is horizontally space consuming and chocolate is carried by conveyer belt.|
+| |FIRMNESS|6|As the machine is double twisting in mechanism the foil is firmly wrapped on either side in opposite direction with help of a dc motor|
+| |PORTABLE|2|The machine is heavy and space consuming and thus not portable easily.|
+| |EASY TO USE|4|The machine is easy to use as  the machine is semiautomatic and mechanism can be seen.|
+|3| | |DATUM|
+|4|SAFETY|9|
 **CLUSTERING OF SUBFUNCTION AND FUNCTIONS IN GLASSBOX/FUNCTION TREE**
 
 
