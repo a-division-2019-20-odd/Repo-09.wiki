@@ -34,7 +34,7 @@
 |TOTAL|5|24|0|-11|
 
 Best concept selected is **Design Idea 2**.
-
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%202.jpg)
 
 **JUSTIFICATION**
 ***
