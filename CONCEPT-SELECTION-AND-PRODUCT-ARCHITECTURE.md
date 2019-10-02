@@ -56,8 +56,7 @@ Best concept selected is **Design Idea 2**.
 
 ***
 **CLUSTERING OF SUB-FUNCTION AND FUNCTIONS INTO SUB-SYSTEM IN GLASS BOX/FUNCTION TREE**
-
-
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/chart2.png)
 
 **IDENTIFIED LIST OF SUBSYSTEMS**
 ***
