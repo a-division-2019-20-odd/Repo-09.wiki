@@ -52,7 +52,6 @@ Main functions of the machine:
 | |8) Roll the chocolate|
 | |9) Cut the wrap|
 | |10) Twist the wrap|
-| |11) Alert the user|
 
 
 3) **DISPENSING UNIT:**
@@ -61,15 +60,15 @@ Main functions of the machine:
 ***
 |USER INPUT|MACHINE OUTPUT|
 |---|---|
-| |12) Carry the chocolate|
-| |13) Transfer/Deliver the chocolate to the bin|
-| |14) Read the process|
-| |15) Alert the user|
-|16) Collect the wrapped chocolate| |
-|17) Turn off| |
-| |18) Accept the input|
-| |19) Read the input|
-| |20) Turn off|
+| |11) Carry the chocolate|
+| |12) Transfer/Deliver the chocolate to the bin|
+| |13) Read the process|
+| |14) Alert the user|
+|15) Collect the wrapped chocolate| |
+|16) Turn off| |
+| |17) Accept the input|
+| |18) Read the input|
+| |19) Turn off|
 
 
 **TASK 2.3.1:**
