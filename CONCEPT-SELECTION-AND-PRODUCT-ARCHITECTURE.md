@@ -69,7 +69,7 @@ Best concept selected is **Design Idea 2**.
 |3|DISPENSING UNIT.|
 
 ***
-COMPONENT HIERARCHY:
+**COMPONENT HIERARCHY:**
 
 
 ***
@@ -88,3 +88,63 @@ COMPONENT HIERARCHY:
 | |Aluminium Foil| |
 
 ***
+
+SYSTEM INTERACTION TABLE:
+
+SUB SYSTEM 1:
+
+
+***
+
+|INTERACTIONS|SUB SYSTEM 2|SUB SYSTEM 3|
+|---|---|---|
+|MATERIAL|YES|YES|
+|DATA|NO|YES|
+|ENERGY|YES|YES|
+|SPATIAL|NO|NO|
+
+JUSTIFICATIONS:
+
+* Material interaction takes place as the chocolate is transferred from 1st subsystem to 2nd and 3rd subsystem.
+* The LED signal, Buzzer sound is the data interaction sent to 3rd subsystem to alert the user but no interaction with 2nd subsystem.
+* The electrical energy is sent to both 2nd and 3rd subsystem as they require electricity to work.
+* No spatial interaction with any subsystem.
+
+SUB SYSTEM 2:
+
+***
+
+ 
+|INTERACTIONS|SUB SYSTEM 1|SUB SYSTEM 3|
+|---|---|---|
+|MATERIAL|YES|YES|
+|DATA|NO|NO|
+|ENERGY|YES|YES|
+|SPATIAL|NO|NO|
+
+JUSTIFICATIONS:
+
+* Material interaction takes place as the chocolate from subsystem 2 is interacted with 1st and 3rd subsystem.
+* No data interaction with the subsystems.
+* Linear, rotatory motion is transferred to conveyor belts by the dc motors.
+* No spatial interactions with any subsystems.
+
+SUB SYSTEM 3:
+
+
+***
+
+
+|INTERACTIONS|SUB SYSTEM 1|SUB SYSTEM 2|
+|---|---|---|
+|MATERIAL|YES|YES|
+|DATA|YES|NO|
+|ENERGY|YES|YES|
+|SPATIAL|NO|NO|
+
+JUSTIFICATIONS:
+
+Material interactions takes place as chocolate is transferred through all the sub systems.
+Light, alerting the user is the data interaction with subsystem 1 and no interaction with subsystem 2.
+Electrical, rotatory energy is interacted with 1st and 2nd subsystem with 3rd subsystem.
+No spatial interactions with any subsystems.
