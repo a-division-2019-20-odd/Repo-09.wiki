@@ -88,15 +88,3 @@ COMPONENT HIERARCHY:
 | |Aluminium Foil| |
 
 ***
-**System interactions details(For above subsystems)**
-Interaction details:
-
-1.**Material interaction**:Chocolates and other packaging materials flow from one subsystem to another.
-
-2.**Energy interaction**:Energy interactions are acting between one subsystem to another.(Electrical energy is converted to mechanical energy through conveyer belt so that it carries the chocolate from one subsytem to another)
-
-3.**Data interactions**:Signals used between one subsystem to another will help the packaging of chocolate in systematic way.However the signals of one subsystem are linked to each other.
-
-4.**Spatial interactions**:These are physical connections between one subsystem to another that defines the whole machine.
-
-**SYSTEM INTERACTION DETAILS TABLE(FOR  ALL THE ABOVE SUBSYSTEMS)**
