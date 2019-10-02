@@ -64,7 +64,7 @@ Best concept selected is **Design Idea 2**.
 
 |Sl.no|SUBSYSTEM NAME|
 |---|---|
-|1|Acquiring the foil piece from the wrapping bundle.|
+|1|Collecting the foil piece from the wrapping bundle.|
 |2|Insertion and sensing of chocolate.|
 |3|Wrapping process of chocolate takes place.|
 |4|The wrapped chocolate is collected in dispensing bin.|
@@ -84,5 +84,45 @@ Interaction details:
 4.**Spatial interactions**:These are physical connections between one subsystem to another that defines the whole machine.
 
 **SYSTEM INTERACTION DETAILS TABLE(FOR  ALL THE ABOVE SUBSYSTEMS)**
+** 1. COLLECTION OF FOIL FROM WRAPPING BUNDLE**
 
+***
+|   |YES/NO|JUSTIFICATION|
+|---|---|---|
+|Energy interaction|Yes|The electrical energy is given to the system by means of battery which help to on the switch.And thus the electrical energy is converted into mechanical energy where the dc motor rotates the foil and conveyer belit starts moving.|
+|Data interaction|Yes|The output signal is given to system so that switch is on and foil is cut to requied shape.|
+|Material interation|Yes|The interaction between the foil and motor,conveyer belt and foil can be seen.|
+|Spatial interaction|Yes|The movement of foil from bundle till it reaches the chocolate/wrapping place the space is required.|
 
+***
+
+**2.INSERTION AND SENSING OF CHOCOLATE**
+ 
+***
+|  |YES/NO|JUSTIFICATION|
+|---|---|---|
+|Energy interaction|Yes|The energy is required for the sensor to sense the chocolate that is kept on the foil.|
+|Data interaction|Yes|The output alert/signal should be provided by the signal so that the chocolate is to be placed on the machine.|
+|Material interaction|Yes|The sensation between the foil and the chocolate/two materials can be seen.|
+|Spatial interaction|No|There is no spatial interaction required.|
+
+***
+**3.WRAPPING PROCESS**
+***
+| |YES/NO|JUSTIFIACTION|
+|---|---|---|
+|Energy interaction|Yes|The input energy is  requird to the system so that it rolls the foil over chocolate and twist the either ends of the foil of chocolate.|
+|Data interaction|No|There is output signal required.|
+|Material interaction|Yes|The sensation between the foil,rolling plates and foil,dc motors so that the foil is twisted is required.|
+|Spatial interaction|Yes|The space is required so that the rolling plates,foil and twisting motors can be placed comfortable.|
+
+***
+**4.DISPENSING PROCESS**
+***
+| |YES/NO|JUSTIFICATION|
+|Energy interaction|Yes|The mechanical energy is required so that it carries the wrapped chocolate from conveyer belt to the bin.|
+|Data interaction|Yes|The output alertness should be given by the system saying the wrapping process is done.|
+|Material interaction|Yes|The interaction between chocolate,conveyer belt and dispensing bin can be seen.|
+|Spatial interaction|Yes|The sufficient space is required to carry chocolate until the dispensing bin.|
+
+***
