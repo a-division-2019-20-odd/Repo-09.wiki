@@ -26,12 +26,12 @@
 |OBJECTIVES|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---|---|---|---|---|
 |SAFETY|+|++|DATUM|-|
-|FIRMNESS|-|+|DATUM|+|
+|FIRMNESS|-|0|DATUM|+|
 |PORTABLE|-|+|DATUM|--|
 |EASY TO USE|+|+|DATUM|-|
-|+ SCORE|13|30|0|6|
+|+ SCORE|13|24|0|6|
 |- SCORE|8|0|0|17|
-|TOTAL|5|30|0|-11|
+|TOTAL|5|24|0|-11|
 
 Best concept selected is **Design Idea 2**.
 
@@ -40,19 +40,19 @@ Best concept selected is **Design Idea 2**.
 ***
 |DESIGN NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---|---|---|---|
-|1|SAFETY|9|As per safety of design 1 the chocolate may fall down due to gravity as there is no proper holder available.|
-| |FIRMNESS|6|There is no guarantee of the foil that it will hold the glue for a longer time and the glue may get dry due to different climatic conditions.|
-| |PORTABLE|2|Portability of machine is upto a small distance as machinery used is very heavy in nature.|
-| |EASY TO USE|4|The machine is easy to use as it doesn't requires more time.|
-|2|SAFETY|9|The design is more safer when compare to others as it is horizontally space consuming and chocolate is carried by conveyer belt.|
-| |FIRMNESS|6|As the machine is double twisting in mechanism the foil is firmly wrapped on either side in opposite direction with help of a dc motor|
-| |PORTABLE|2|The machine is heavy and space consuming and thus not portable easily.|
-| |EASY TO USE|4|The machine is easy to use as  the machine is semiautomatic and mechanism can be seen.|
+|1|SAFETY|9|It is safe as there is no usage of sharp blade.|
+| |FIRMNESS|-6|It wraps with more firm as wrapping material is in proper contact.|
+| |PORTABLE|-2|It is large in size as compared to design 3.|
+| |EASY TO USE|4|The machine is easy to use as it does not require more components.|
+|2|SAFETY|18|It is the safest as there is heat required and any sharp things(except blade).|
+| |FIRMNESS|0|No difference as both uses same mechanisms.|
+| |PORTABLE|2|It is small in dimensions compared to design 3.|
+| |EASY TO USE|4|Its is easy to use as there is no complex mechanism involved.|
 |3| | |DATUM|
-|4|SAFETY|9|The machine is not safer as the sealing machine varies in its temperature and may cause melting of the chocolate.|
-| |FIRMNESS|6|The firmness of sealing of machine is high but increase in temperature may cause the foil to catch fire.|
-| |PORTABLE|2|The machine is not portable as it is large in size.|
-| |EASY TO USE|4|The machine is not easy to use as the heat may cause any sort to injury.|
+|4|SAFETY|-9|Because some change is temperature may damage the product.|
+| |FIRMNESS|6|The firmness of sealing of machine is good as proper sealing takes place.|
+| |PORTABLE|-4|The machine is not portable as it is large in size.|
+| |EASY TO USE|-4|The machine is not easy to use as damage may happen due to spring loaded plank.|
 
 ***
 **CLUSTERING OF SUBFUNCTION AND FUNCTIONS IN GLASSBOX/FUNCTION TREE**
