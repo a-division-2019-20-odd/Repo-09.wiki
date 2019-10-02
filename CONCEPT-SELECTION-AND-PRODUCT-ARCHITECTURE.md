@@ -89,9 +89,9 @@ Best concept selected is **Design Idea 2**.
 
 ***
 
-SYSTEM INTERACTION TABLE:
+**SYSTEM INTERACTION TABLE:**
 
-SUB SYSTEM 1:
+**SUB SYSTEM 1:**
 
 
 ***
@@ -110,7 +110,7 @@ JUSTIFICATIONS:
 * The electrical energy is sent to both 2nd and 3rd subsystem as they require electricity to work.
 * No spatial interaction with any subsystem.
 
-SUB SYSTEM 2:
+**SUB SYSTEM 2:**
 
 ***
 
@@ -129,7 +129,7 @@ JUSTIFICATIONS:
 * Linear, rotatory motion is transferred to conveyor belts by the dc motors.
 * No spatial interactions with any subsystems.
 
-SUB SYSTEM 3:
+**SUB SYSTEM 3:**
 
 
 ***
@@ -144,7 +144,7 @@ SUB SYSTEM 3:
 
 JUSTIFICATIONS:
 
-Material interactions takes place as chocolate is transferred through all the sub systems.
-Light, alerting the user is the data interaction with subsystem 1 and no interaction with subsystem 2.
-Electrical, rotatory energy is interacted with 1st and 2nd subsystem with 3rd subsystem.
-No spatial interactions with any subsystems.
+* Material interactions takes place as chocolate is transferred through all the sub systems.
+* Light, alerting the user is the data interaction with subsystem 1 and no interaction with subsystem 2.
+* Electrical, rotatory energy is interacted with 1st and 2nd subsystem with 3rd subsystem.
+* No spatial interactions with any subsystems.
