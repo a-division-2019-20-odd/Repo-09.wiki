@@ -84,6 +84,8 @@ Interaction details:
 4.**Spatial interactions**:These are physical connections between one subsystem to another that defines the whole machine.
 
 **SYSTEM INTERACTION DETAILS TABLE(FOR  ALL THE ABOVE SUBSYSTEMS)**
+
+
 ** 1. COLLECTION OF FOIL FROM WRAPPING BUNDLE**
 
 ***
@@ -117,9 +119,12 @@ Interaction details:
 |Spatial interaction|Yes|The space is required so that the rolling plates,foil and twisting motors can be placed comfortable.|
 
 ***
+
 **4.DISPENSING PROCESS**
+
 ***
 | |YES/NO|JUSTIFICATION|
+|---|---|---|
 |Energy interaction|Yes|The mechanical energy is required so that it carries the wrapped chocolate from conveyer belt to the bin.|
 |Data interaction|Yes|The output alertness should be given by the system saying the wrapping process is done.|
 |Material interaction|Yes|The interaction between chocolate,conveyer belt and dispensing bin can be seen.|
