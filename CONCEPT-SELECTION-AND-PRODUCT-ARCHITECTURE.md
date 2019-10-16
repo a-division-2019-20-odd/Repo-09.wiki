@@ -82,9 +82,9 @@ Best concept selected is **Design Idea 2**.
 |INPUT UNIT|PROCESSING UNIT|DISPENSING UNIT|
 |---|---|---|
 |Rectangular Box|IR Sensor|Conveyor Belt|
-|LED Lights|DC Motor|Collecting Bin|
-|Switches|Blade|Buzzer|
-| |Aluminium Foil| |
+|Blade|DC Motor|Collecting Bin|
+|Switches|LED Lights|Buzzer|
+|Aluminium Foil || |
 
 ***
 
