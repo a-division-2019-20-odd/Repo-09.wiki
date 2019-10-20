@@ -2,6 +2,7 @@
 ***
 
 |SL NO.|PART NAME|MATERIAL USED|QUANTITY REQUIRED|AMOUNT|DESCRIPTION|FUNCTION|
+|---|---|---|---|---|---|---|
 |1|STAND|-|1|200| |To hold the foil|
 |2|DC MOTOR|-|2|130| |Rotate foil bundle and conveyor belt|
 |3|ALUMINIUM FOLIL|-|1 Roll|30| |To wrap| 
