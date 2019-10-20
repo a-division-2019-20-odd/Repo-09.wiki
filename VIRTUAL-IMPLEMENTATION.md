@@ -1,7 +1,7 @@
 
 ***
 
-|SL NO.|PART NAME|MATERIAL USED|QUANTITY REQUIRED|AMOUNT|DESCRIPTION|FUNCTION|
+|SL NO.|PARTS NAME|MATERIAL USED|QUANTITY REQUIRED|AMOUNT|DESCRIPTION|FUNCTION|
 |---|---|---|---|---|---|---|
 |1|STAND|-|1|200| |To hold the foil|
 |2|DC MOTOR|-|2|130| |Rotate foil bundle and conveyor belt|
@@ -23,7 +23,7 @@
 
 
 ***
-|SL NO.|PART NAME|MATERIAL USED|QUANTITY|AMOUNT|DESCRIPTION|FUNCTIONS|
+|SL NO.|PARTS NAME|MATERIAL USED|QUANTITY REQUIRED|AMOUNT|DESCRIPTION|FUNCTION|
 |---|---|---|---|---|---|---|
 |1|ROLLING ROD|PVC PIPE|2|100| |To move conveyor belt|
 |2|CONVEYOR BELT|-|1| | |To move materials|
@@ -38,3 +38,15 @@
 |11|FEMALE TO FEMALE CONNECTORS|-|2|5| |To connect arduino board,relays,breadboard|
 |12|ADAPTER|-|1|100| |To supply power|
 |13|2-WAY RELAY KEY|-|2|120| |To connect arduino board,DC motor|
+
+
+***
+|SL NO.|PARTS NAME|MATERIAL USED|QUANTITY REQUIRED|AMOUNT|DESCRIPTION|FUNCTION|
+|---|---|---|---|---|---|---|
+|1|DC MOTOR|-|3|195|12V,10rpm|To rotate the conveyor belt|
+|2|MICRO CONTROLLER|ARDUINO MEGA|1|640|AT 2560| |
+|3|IR SENSOR|-|1| | |
+|4|CONVEYOR BELT|CLOTH|1|15cm*85cm| |
+|5|2-CHANNEL RELAY|-|2| | | |
+|6|NUTS AND BOLTS|-|-|50| | |
+|7|LED LIGHT|-|-|10| | |
