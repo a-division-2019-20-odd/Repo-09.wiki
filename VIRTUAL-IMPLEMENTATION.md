@@ -20,3 +20,21 @@
 |15|POWER JACK|-|2|50| |To transform power to dc motor|
 |16|ADAPTER|-|2|100| |To supply the electricity|
 |17|2-WAY RELAY KEY|-|1|120| |To connect dc motor|
+
+
+***
+|SL NO.|PART NAME|MATERIAL USED|QUANTITY|AMOUNT|DESCRIPTION|FUNCTIONS|
+|---|---|---|---|---|---|---|
+|1|ROLLING ROD|PVC PIPE|2|100| |To move conveyor belt|
+|2|CONVEYOR BELT|-|1| | |To move materials|
+|3|IR SENSOR|-|1|45| |To sense the collected chocolate|
+|4|BIN|PLASTIC|1|100| |To store wrapped chocolate|
+|5|DC MOTOR|-|1|65| |To rotate conveyor belt|
+|6|LED LIGHT|-|1|50| |To alert the completion of process to the user|
+|7|MOTOR CLMAP|-|1|30| |To hold the motors|
+|8|M8 BOLTS|-|-|50| |To fix the parts|
+|9|NUTS|-|-|50| |To fix the parts|
+|10|MALE TO FEMALE CONNECTORS|-|10|20| |To connect arduino board,relays,breadboard|
+|11|FEMALE TO FEMALE CONNECTORS|-|2|5| |To connect arduino board,relays,breadboard|
+|12|ADAPTER|-|1|100| |To supply power|
+|13|2-WAY RELAY KEY|-|2|120| |To connect arduino board,DC motor|
