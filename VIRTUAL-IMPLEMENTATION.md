@@ -54,3 +54,8 @@
 |12|ADAPTER|-|1|100| |To supply power|
 |13|2-WAY RELAY KEY|-|2|120| |To connect arduino board,DC motor|
 
+**CIRCUIT DIAGRAMS:**
+
+**INPUT UNIT:**
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/INPUT%20UNIT%20CIRCUIT.jpg)
+
