@@ -10,16 +10,14 @@
 |5|CONVEYOR BELT|-|1|-| |To move the materials|
 |6|BLADE|-|1|20| |To cut the foil|
 |7|MOTOR CLAMP|-|2|30| |To hold the motor|
-|8|M8 BOLTS|-|-|20| |To fix the parts|
-|9|NUTS|-|-|20| |To fix the parts|
-|10|IR SENSORS|-|1|45| |To sense the presence of chocolate|
-|11|MALE TO MALE CONNECTORS|-|10|20| |To connect the relay,breadboard,arduino board etc|
-|12|FEMALE TO FEMALE CONNECTORS|-|3|5| | |
-|13|ARDUINO BOARD|-|1|640| |For process of wrapping|
-|14|BREAD BOARD|-|1|65| |To interconnect the connections|
-|15|POWER JACK|-|2|50| |To transform power to dc motor|
-|16|ADAPTER|-|2|100| |To supply the electricity|
-|17|2-WAY RELAY KEY|-|1|120| |To connect dc motor|
+|8|NUTS AND BOLTS|-|-|20| |To fix the parts|
+|9|MALE TO MALE CONNECTORS|-|10|20| |To connect the relay,breadboard,arduino board etc|
+|10|FEMALE TO FEMALE CONNECTORS|-|3|5| | |
+|11|ARDUINO BOARD|-|1|640| |For process of wrapping|
+|12|BREAD BOARD|-|1|65| |To interconnect the connections|
+|13|POWER JACK|-|2|50| |To transform power to dc motor|
+|14|ADAPTER|-|2|100| |To supply the electricity|
+|15|2-WAY RELAY KEY|-|1|120| |To connect dc motor|
 
 **PROCESSING UNIT:**
 
@@ -47,12 +45,10 @@
 |5|DC MOTOR|-|1|65| |To rotate conveyor belt|
 |6|LED LIGHT|-|1|50| |To alert the completion of process to the user|
 |7|MOTOR CLMAP|-|1|30| |To hold the motors|
-|8|M8 BOLTS|-|-|50| |To fix the parts|
-|9|NUTS|-|-|50| |To fix the parts|
-|10|MALE TO FEMALE CONNECTORS|-|10|20| |To connect arduino board,relays,breadboard|
-|11|FEMALE TO FEMALE CONNECTORS|-|2|5| |To connect arduino board,relays,breadboard|
-|12|ADAPTER|-|1|100| |To supply power|
-|13|2-WAY RELAY KEY|-|2|120| |To connect arduino board,DC motor|
+|8|NUTS AND BOLTS|-|-|50| |To fix the parts|
+|9|MALE TO FEMALE CONNECTORS|-|10|20| |To connect arduino board,relays,breadboard|
+|10|FEMALE TO FEMALE CONNECTORS|-|2|5| |To connect arduino board,relays,breadboard|
+|11|2-WAY RELAY KEY|-|2|120| |To control the DC motor|
 
 **CIRCUIT DIAGRAMS:**
 
