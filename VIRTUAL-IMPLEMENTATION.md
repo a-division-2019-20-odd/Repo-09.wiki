@@ -59,3 +59,5 @@
 **INPUT UNIT:**
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/INPUT%20UNIT%20CIRCUIT.jpg)
 
+**PROCESSING UNIT:**
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/PROCESSING%20UNIT%20CIRCUIT.jpg)
