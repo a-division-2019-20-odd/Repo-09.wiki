@@ -21,6 +21,19 @@
 |16|ADAPTER|-|2|100| |To supply the electricity|
 |17|2-WAY RELAY KEY|-|1|120| |To connect dc motor|
 
+**PROCESSING UNIT:**
+
+***
+|SL NO.|PARTS NAME|MATERIAL USED|QUANTITY REQUIRED|AMOUNT|DESCRIPTION|FUNCTION|
+|---|---|---|---|---|---|---|
+|1|DC MOTOR|-|3|195|12V,10rpm|To rotate the conveyor belt|
+|2|MICRO CONTROLLER|ARDUINO MEGA|1|640|AT 2560| |
+|3|IR SENSOR|-|1| |-|Sense the chocolate|
+|4|CONVEYOR BELT|CLOTH|1|15cm*85cm| |Transfer the chocolate|
+|5|2-CHANNEL RELAY|-|2| |-|Control the DC Motor|
+|6|NUTS AND BOLTS|-|-|50| | |
+|7|LED LIGHT|-|-|10| |To alert the user|
+
 **DISPENSING UNIT:**
 
 
@@ -41,15 +54,3 @@
 |12|ADAPTER|-|1|100| |To supply power|
 |13|2-WAY RELAY KEY|-|2|120| |To connect arduino board,DC motor|
 
-**PROCESSING UNIT:**
-
-***
-|SL NO.|PARTS NAME|MATERIAL USED|QUANTITY REQUIRED|AMOUNT|DESCRIPTION|FUNCTION|
-|---|---|---|---|---|---|---|
-|1|DC MOTOR|-|3|195|12V,10rpm|To rotate the conveyor belt|
-|2|MICRO CONTROLLER|ARDUINO MEGA|1|640|AT 2560| |
-|3|IR SENSOR|-|1| |-|Sense the chocolate|
-|4|CONVEYOR BELT|CLOTH|1|15cm*85cm| |Transfer the chocolate|
-|5|2-CHANNEL RELAY|-|2| |-|Control the DC Motor|
-|6|NUTS AND BOLTS|-|-|50| | |
-|7|LED LIGHT|-|-|10| |To alert the user|
