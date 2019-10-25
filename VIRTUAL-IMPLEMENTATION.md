@@ -80,6 +80,9 @@ TOTAL BILLING OF MATERIALS:
 **PROCESSING UNIT:**
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/PROCESSING%20UNIT%20CIRCUIT.jpg)
 
+**DISPENSING UNIT:**
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/DISPENSING%20UNIT.png)
+
 FINAL ASSEMBLY:
 
 [Final Assembly](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Assembly1.iam)
