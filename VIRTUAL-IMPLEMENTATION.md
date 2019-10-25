@@ -88,6 +88,9 @@ TOTAL BILLING OF MATERIALS:
 **INPUT UNIT MODEL:**
 [Input unit model](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/input%20Assembly.iam)
 
+**PROCESSING UNIT MODEL:**
+[Processing unit model](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Processing%20Assembly.iam)
+
 FINAL ASSEMBLY:
 
 [Final Assembly](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Assembly1.iam)
