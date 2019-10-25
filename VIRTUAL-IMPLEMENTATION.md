@@ -83,6 +83,11 @@ TOTAL BILLING OF MATERIALS:
 **DISPENSING UNIT:**
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/DISPENSING%20UNIT.png)
 
+**3D MODELS:**
+
+**INPUT UNIT MODEL:**
+[Input unit model](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/input%20Assembly.iam)
+
 FINAL ASSEMBLY:
 
 [Final Assembly](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Assembly1.iam)
