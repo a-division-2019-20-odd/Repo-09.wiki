@@ -91,6 +91,9 @@ TOTAL BILLING OF MATERIALS:
 **PROCESSING UNIT MODEL:**
 [Processing unit model](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Processing%20Assembly.iam)
 
+**DISPENSING UNIT MODEL:**
+[Dispensing unit model](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Dispensing%20Assembly.iam)
+
 FINAL ASSEMBLY:
 
 [Final Assembly](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Assembly1.iam)
