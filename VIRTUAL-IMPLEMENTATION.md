@@ -110,6 +110,5 @@ TOTAL BILLING OF MATERIALS:
 **DISPENSING UNIT MODEL:**
 [Dispensing unit model](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Dispensing%20Assembly.iam)
 
-FINAL ASSEMBLY:
-
+**FINAL ASSEMBLY:**
 [Final Assembly](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Assembly1.iam)
