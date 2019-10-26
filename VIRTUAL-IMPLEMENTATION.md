@@ -86,9 +86,12 @@ TOTAL BILLING OF MATERIALS:
 **FLOWCHARTS:**
 
 **INPUT UNIT FLOWCHART:**
+
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/INPUT%20UNIT%20CHART.png)
 
+**PROCESSING UNIT FLOWCHART:**
 
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/PROCESSING%20UNIT%20CHART.png)
 
 
 
