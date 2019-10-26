@@ -83,6 +83,15 @@ TOTAL BILLING OF MATERIALS:
 **DISPENSING UNIT:**
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/DISPENSING%20UNIT.png)
 
+**FLOWCHARTS:**
+
+**INPUT UNIT FLOWCHART:**
+![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/INPUT%20UNIT%20CHART.png)
+
+
+
+
+
 **3D MODELS:**
 
 **INPUT UNIT MODEL:**
