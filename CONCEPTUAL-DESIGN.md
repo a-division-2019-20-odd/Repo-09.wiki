@@ -2,7 +2,7 @@
 
 **PROBLEM DEFINITION VERSION 1.3**
 
-Design a semi-automated machine which has the features of safety, firm wrapping, easy to use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates/minute and the cost should not exceed Rs. 4000. The machine should display light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should cut the wrapping foil with given respective sizes and rolled over a conveyor belt through double twisting and delivered to the container bin after the completion of the process. Once the whole process is done with, it alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a light signal else the different light must be displayed.
+Design a semi-automated machine which has the features of safety, firm wrapping, easy to use, and must be portable. The size of the machine is 90 * 30 * 30 cm. The cuboidal bars of chocolate should be wrapped by aluminium foil. The chocolate should be of the size 3 * 1 * 1 cm and the material to be wrapped must be of size 7 * 5 cm. The efficiency of the machine must be 2 chocolates/minute and the cost should not exceed Rs. 4000. The machine should display light once it gets started, followed by sensing the presence of chocolate and draw the wrapping foil on the chocolate. It should roll the wrapping foil over a conveyor belt through sealing and delivered to the container bin after the completion of the process. Once the whole process is done with, it alerts the user of the completed process. Within this span, if there is any shortage of the wrapping material, the machine must give a light signal else the different light must be displayed.
 
 **TASK 2.2**
 
@@ -50,8 +50,7 @@ Main functions of the machine:
 |USER INPUT|MACHINE OUTPUT|
 |---|---|
 | |8) Roll the chocolate|
-| |9) Cut the wrap|
-| |10) Twist the wrap|
+| |9) Seal the wrap|
 
 
 3) **DISPENSING UNIT:**
@@ -60,15 +59,15 @@ Main functions of the machine:
 ***
 |USER INPUT|MACHINE OUTPUT|
 |---|---|
-| |11) Carry the chocolate|
-| |12) Transfer/Deliver the chocolate to the bin|
-| |13) Read the process|
-| |14) Alert the user|
-|15) Collect the wrapped chocolate| |
-|16) Turn off| |
-| |17) Accept the input|
-| |18) Read the input|
-| |19) Turn off|
+| |10) Carry the chocolate|
+| |11) Transfer/Deliver the chocolate to the bin|
+| |12) Read the process|
+| |13) Alert the user|
+|14) Collect the wrapped chocolate| |
+|15) Turn off| |
+| |16) Accept the input|
+| |17) Read the input|
+| |18) Turn off|
 
 
 **TASK 2.3.1:**
@@ -87,12 +86,12 @@ Main functions of the machine:
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Functions1.png)
 **DESIGN 1**
 
-Chocolate enters through Funnel input, the machine senses the chocolate with Touch sensor, uses gravitational force to move ahead and gets sealed through both side and edge sealers and finnaly gives vibration after the completion of the process and displays green light. 
+Chocolate enters through Funnel input, the machine senses the chocolate with Touch sensor, uses gravitational force to move ahead and gets sealed through both side and edge sealers and finaly gives vibration after the completion of the process and displays green light. 
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/Design%201.jpg)
 
 **DESIGN 2**
 
- Chocolate enters through Rectangular input, the machine senses the chocolate with IR sensor, the chocolate moves on a Conveyor belt, gets twisted on either ends by the dc motor and finally gives a buzzer sound after the completion of the process and displays red light.
+ Chocolate enters through Rectangular input, the machine senses the chocolate with IR sensor, the chocolate moves on a Conveyor belt, gets sealed on all ends by the dc motor and finally gives a buzzer sound after the completion of the process and displays red light.
 ![](https://github.com/a-division-2019-20-odd/Repo-09/blob/master/IMG-20191015-WA0010.jpeg)
 **DESIGN 3**
 
